@@ -1,0 +1,5093 @@
+{
+ "updated": "2026-11-30T01:41:41.980Z",
+ "year": 2026,
+ "source": "Ministerio del Interior, escrutinio provisional, vía RTVE (resultados-elecciones.rtve.es)",
+ "official": false,
+ "escrutado": 99.99,
+ "participacion": 79.52,
+ "sourceUpdated": "2026-11-30T01:40:25.227Z",
+ "national": {
+  "29": {
+   "votes": 1501,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "29"
+   ]
+  },
+  "PP": {
+   "votes": 9321965,
+   "pct": 32.94,
+   "seats": 134,
+   "siglas": [
+    "PP",
+    "UPN-PP"
+   ]
+  },
+  "PSOE": {
+   "votes": 8168811,
+   "pct": 28.87,
+   "seats": 116,
+   "siglas": [
+    "PSOE"
+   ]
+  },
+  "VOX": {
+   "votes": 4555146,
+   "pct": 16.1,
+   "seats": 52,
+   "siglas": [
+    "VOX"
+   ]
+  },
+  "ERC": {
+   "votes": 849520,
+   "pct": 3,
+   "seats": 11,
+   "siglas": [
+    "ERC"
+   ]
+  },
+  "FA": {
+   "votes": 1434767,
+   "pct": 5.07,
+   "seats": 10,
+   "siglas": [
+    "FA"
+   ]
+  },
+  "BILDU": {
+   "votes": 514281,
+   "pct": 1.81,
+   "seats": 7,
+   "siglas": [
+    "EH BILDU"
+   ]
+  },
+  "JUNTS": {
+   "votes": 428895,
+   "pct": 1.51,
+   "seats": 5,
+   "siglas": [
+    "JxCat"
+   ]
+  },
+  "AA": {
+   "votes": 541427,
+   "pct": 1.91,
+   "seats": 4,
+   "siglas": [
+    "ADELANTE ANDALUCÍA"
+   ]
+  },
+  "FV": {
+   "votes": 395727,
+   "pct": 1.39,
+   "seats": 3,
+   "siglas": [
+    "COMPROMIS-EUPV-PODEM-ERPV"
+   ]
+  },
+  "BNG": {
+   "votes": 287072,
+   "pct": 1.01,
+   "seats": 3,
+   "siglas": [
+    "BNG"
+   ]
+  },
+  "PNV": {
+   "votes": 257067,
+   "pct": 0.9,
+   "seats": 3,
+   "siglas": [
+    "EAJ-PNV"
+   ]
+  },
+  "CC": {
+   "votes": 128963,
+   "pct": 0.45,
+   "seats": 2,
+   "siglas": [
+    "CCa-1ºCAN"
+   ]
+  },
+  "SALF": {
+   "votes": 462615,
+   "pct": 1.63,
+   "seats": 0,
+   "siglas": [
+    "SALF"
+   ]
+  },
+  "PODEMOS": {
+   "votes": 91891,
+   "pct": 0.32,
+   "seats": 0,
+   "siglas": [
+    "PODEMOS"
+   ]
+  },
+  "FO": {
+   "votes": 89675,
+   "pct": 0.31,
+   "seats": 0,
+   "siglas": [
+    "FO"
+   ]
+  },
+  "PACMA": {
+   "votes": 83762,
+   "pct": 0.29,
+   "seats": 0,
+   "siglas": [
+    "PACMA"
+   ]
+  },
+  "NC-BC, PODEMOS, IU, SUMAR": {
+   "votes": 77343,
+   "pct": 0.27,
+   "seats": 0,
+   "siglas": [
+    "NC-BC, PODEMOS, IU, SUMAR"
+   ]
+  },
+  "ALHORA": {
+   "votes": 54128,
+   "pct": 0.19,
+   "seats": 0,
+   "siglas": [
+    "ALHORA"
+   ]
+  },
+  "D21": {
+   "votes": 53262,
+   "pct": 0.18,
+   "seats": 0,
+   "siglas": [
+    "D21"
+   ]
+  },
+  "PCTE": {
+   "votes": 31586,
+   "pct": 0.11,
+   "seats": 0,
+   "siglas": [
+    "PCTE"
+   ]
+  },
+  "MUNDO+JUSTO": {
+   "votes": 21420,
+   "pct": 0.07,
+   "seats": 0,
+   "siglas": [
+    "MUNDO+JUSTO"
+   ]
+  },
+  "ESCAÑOS EN BLANCO": {
+   "votes": 14097,
+   "pct": 0.04,
+   "seats": 0,
+   "siglas": [
+    "ESCAÑOS EN BLANCO"
+   ]
+  },
+  "FE de las JONS": {
+   "votes": 7853,
+   "pct": 0.02,
+   "seats": 0,
+   "siglas": [
+    "FE de las JONS"
+   ]
+  },
+  "DRG": {
+   "votes": 7298,
+   "pct": 0.02,
+   "seats": 0,
+   "siglas": [
+    "D.R.G"
+   ]
+  },
+  "TERUEL EXISTE": {
+   "votes": 6865,
+   "pct": 0.02,
+   "seats": 0,
+   "siglas": [
+    "TERUEL EXISTE"
+   ]
+  },
+  "IE": {
+   "votes": 6686,
+   "pct": 0.02,
+   "seats": 0,
+   "siglas": [
+    "IE"
+   ]
+  },
+  "GBAI": {
+   "votes": 6090,
+   "pct": 0.02,
+   "seats": 0,
+   "siglas": [
+    "GBAI"
+   ]
+  },
+  "NEX": {
+   "votes": 4646,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "NEX"
+   ]
+  },
+  "SY": {
+   "votes": 4248,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "SY"
+   ]
+  },
+  "PREPAL": {
+   "votes": 3102,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "PREPAL"
+   ]
+  },
+  "VLC": {
+   "votes": 2953,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "VLC"
+   ]
+  },
+  "PARTIDO AUTÓNOMOS": {
+   "votes": 2655,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "PARTIDO AUTÓNOMOS"
+   ]
+  },
+  "PH": {
+   "votes": 2307,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "PH"
+   ]
+  },
+  "AGENDA VALENCIANA": {
+   "votes": 2214,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "AGENDA VALENCIANA"
+   ]
+  },
+  "LIB": {
+   "votes": 2042,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "LIB"
+   ]
+  },
+  "3e": {
+   "votes": 1648,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "3e"
+   ]
+  },
+  "FIA": {
+   "votes": 1199,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "FIA"
+   ]
+  },
+  "PCPC": {
+   "votes": 963,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "PCPC"
+   ]
+  },
+  "P ALANTRE": {
+   "votes": 728,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "P. ALANTRE"
+   ]
+  },
+  "RRB": {
+   "votes": 634,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "RRB"
+   ]
+  },
+  "PANCAL-URCI": {
+   "votes": 497,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "PANCAL-URCI"
+   ]
+  },
+  "EGUZKILORE": {
+   "votes": 412,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "EGUZKILORE"
+   ]
+  },
+  "PUEDE": {
+   "votes": 338,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "PUEDE"
+   ]
+  },
+  "CNV": {
+   "votes": 256,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "CNV"
+   ]
+  },
+  "PFAC": {
+   "votes": 150,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "PFAC"
+   ]
+  },
+  "PDSJE": {
+   "votes": 141,
+   "pct": 0.01,
+   "seats": 0,
+   "siglas": [
+    "P.D.S.J.E."
+   ]
+  }
+ },
+ "provinces": {
+  "10": {
+   "escrutado": 100,
+   "participacion": 79.67,
+   "seats": 4,
+   "parties": {
+    "PSOE": {
+     "votes": 96047,
+     "pct": 38.22,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "PP": {
+     "votes": 95708,
+     "pct": 38.09,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "VOX": {
+     "votes": 43715,
+     "pct": 17.39,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 5268,
+     "pct": 2.09,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 3176,
+     "pct": 1.26,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "NEX": {
+     "votes": 2010,
+     "pct": 0.79,
+     "seats": 0,
+     "siglas": [
+      "NEX"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1171,
+     "pct": 0.46,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 606,
+     "pct": 0.24,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 240,
+     "pct": 0.09,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "11": {
+   "escrutado": 100,
+   "participacion": 75.82,
+   "seats": 8,
+   "parties": {
+    "PP": {
+     "votes": 241889,
+     "pct": 31.97,
+     "seats": 3,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 195205,
+     "pct": 25.8,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 149781,
+     "pct": 19.79,
+     "seats": 2,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "AA": {
+     "votes": 117288,
+     "pct": 15.5,
+     "seats": 1,
+     "siglas": [
+      "ADELANTE ANDALUCÍA"
+     ]
+    },
+    "SALF": {
+     "votes": 21244,
+     "pct": 2.8,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "FA": {
+     "votes": 14768,
+     "pct": 1.95,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "PACMA": {
+     "votes": 3218,
+     "pct": 0.42,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1594,
+     "pct": 0.21,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 1337,
+     "pct": 0.17,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 799,
+     "pct": 0.1,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PCTE": {
+     "votes": 579,
+     "pct": 0.07,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "12": {
+   "escrutado": 100,
+   "participacion": 80.96,
+   "seats": 5,
+   "parties": {
+    "PP": {
+     "votes": 117506,
+     "pct": 33.74,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 103030,
+     "pct": 29.59,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 70908,
+     "pct": 20.36,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FV": {
+     "votes": 40258,
+     "pct": 11.56,
+     "seats": 0,
+     "siglas": [
+      "COMPROMIS-EUPV-PODEM-ERPV"
+     ]
+    },
+    "SALF": {
+     "votes": 7287,
+     "pct": 2.09,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PACMA": {
+     "votes": 1756,
+     "pct": 0.5,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 1456,
+     "pct": 0.41,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PARTIDO AUTÓNOMOS": {
+     "votes": 636,
+     "pct": 0.18,
+     "seats": 0,
+     "siglas": [
+      "PARTIDO AUTÓNOMOS"
+     ]
+    },
+    "PCTE": {
+     "votes": 425,
+     "pct": 0.12,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "FE de las JONS": {
+     "votes": 328,
+     "pct": 0.09,
+     "seats": 0,
+     "siglas": [
+      "FE de las JONS"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "13": {
+   "escrutado": 100,
+   "participacion": 81.01,
+   "seats": 5,
+   "parties": {
+    "PP": {
+     "votes": 130827,
+     "pct": 42.62,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 100872,
+     "pct": 32.86,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 60371,
+     "pct": 19.66,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 7259,
+     "pct": 2.36,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "FO": {
+     "votes": 1342,
+     "pct": 0.43,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 975,
+     "pct": 0.31,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "14": {
+   "escrutado": 100,
+   "participacion": 80.62,
+   "seats": 6,
+   "parties": {
+    "PP": {
+     "votes": 183775,
+     "pct": 36.78,
+     "seats": 3,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 138949,
+     "pct": 27.81,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 89237,
+     "pct": 17.86,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "AA": {
+     "votes": 48715,
+     "pct": 9.75,
+     "seats": 0,
+     "siglas": [
+      "ADELANTE ANDALUCÍA"
+     ]
+    },
+    "FA": {
+     "votes": 17172,
+     "pct": 3.43,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 10362,
+     "pct": 2.07,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PACMA": {
+     "votes": 1467,
+     "pct": 0.29,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1179,
+     "pct": 0.23,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "ESCAÑOS EN BLANCO": {
+     "votes": 986,
+     "pct": 0.19,
+     "seats": 0,
+     "siglas": [
+      "ESCAÑOS EN BLANCO"
+     ]
+    },
+    "FO": {
+     "votes": 937,
+     "pct": 0.18,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 678,
+     "pct": 0.13,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "FE de las JONS": {
+     "votes": 354,
+     "pct": 0.07,
+     "seats": 0,
+     "siglas": [
+      "FE de las JONS"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:34:24.588Z"
+  },
+  "15": {
+   "escrutado": 100,
+   "participacion": 79.73,
+   "seats": 8,
+   "parties": {
+    "PP": {
+     "votes": 304829,
+     "pct": 41.58,
+     "seats": 4,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 201429,
+     "pct": 27.47,
+     "seats": 2,
+     "siglas": [
+      "PSdeG-PSOE"
+     ]
+    },
+    "BNG": {
+     "votes": 135365,
+     "pct": 18.46,
+     "seats": 2,
+     "siglas": [
+      "B.N.G."
+     ]
+    },
+    "VOX": {
+     "votes": 59774,
+     "pct": 8.15,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 12507,
+     "pct": 1.7,
+     "seats": 0,
+     "siglas": [
+      "FRENTE AMPLIO-FRONTE AMPLA"
+     ]
+    },
+    "SALF": {
+     "votes": 5735,
+     "pct": 0.78,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1651,
+     "pct": 0.22,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 1451,
+     "pct": 0.19,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTG": {
+     "votes": 510,
+     "pct": 0.06,
+     "seats": 0,
+     "siglas": [
+      "PCTG"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "16": {
+   "escrutado": 100,
+   "participacion": 82.23,
+   "seats": 3,
+   "parties": {
+    "PP": {
+     "votes": 47174,
+     "pct": 39.41,
+     "seats": 1,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 41932,
+     "pct": 35.03,
+     "seats": 1,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 23917,
+     "pct": 19.98,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 2187,
+     "pct": 1.82,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 1333,
+     "pct": 1.11,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 408,
+     "pct": 0.34,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "PACMA": {
+     "votes": 364,
+     "pct": 0.3,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 244,
+     "pct": 0.2,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 163,
+     "pct": 0.13,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PCTE": {
+     "votes": 94,
+     "pct": 0.07,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:19:24.860Z"
+  },
+  "17": {
+   "escrutado": 100,
+   "participacion": 74.03,
+   "seats": 6,
+   "parties": {
+    "PSOE": {
+     "votes": 113122,
+     "pct": 28.4,
+     "seats": 2,
+     "siglas": [
+      "PSC"
+     ]
+    },
+    "ERC": {
+     "votes": 81338,
+     "pct": 20.42,
+     "seats": 1,
+     "siglas": [
+      "ERC"
+     ]
+    },
+    "JUNTS": {
+     "votes": 70905,
+     "pct": 17.8,
+     "seats": 1,
+     "siglas": [
+      "JxCat"
+     ]
+    },
+    "PP": {
+     "votes": 49878,
+     "pct": 12.52,
+     "seats": 1,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "VOX": {
+     "votes": 49119,
+     "pct": 12.33,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "COMUNS-FRONT AMPLI": {
+     "votes": 16773,
+     "pct": 4.21,
+     "seats": 0,
+     "siglas": [
+      "COMUNS-FRONT AMPLI"
+     ]
+    },
+    "ALHORA": {
+     "votes": 6959,
+     "pct": 1.74,
+     "seats": 0,
+     "siglas": [
+      "ALHORA"
+     ]
+    },
+    "PACMA": {
+     "votes": 3377,
+     "pct": 0.84,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 1243,
+     "pct": 0.31,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTC": {
+     "votes": 653,
+     "pct": 0.16,
+     "seats": 0,
+     "siglas": [
+      "PCTC"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:19:24.860Z"
+  },
+  "18": {
+   "escrutado": 100,
+   "participacion": 80.22,
+   "seats": 7,
+   "parties": {
+    "PP": {
+     "votes": 201709,
+     "pct": 34.87,
+     "seats": 3,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 172788,
+     "pct": 29.87,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 121281,
+     "pct": 20.97,
+     "seats": 2,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "AA": {
+     "votes": 46051,
+     "pct": 7.96,
+     "seats": 0,
+     "siglas": [
+      "ADELANTE ANDALUCÍA"
+     ]
+    },
+    "FA": {
+     "votes": 13363,
+     "pct": 2.31,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 11504,
+     "pct": 1.98,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PACMA": {
+     "votes": 1802,
+     "pct": 0.31,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1653,
+     "pct": 0.28,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 966,
+     "pct": 0.16,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 668,
+     "pct": 0.11,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PCTE": {
+     "votes": 587,
+     "pct": 0.1,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "19": {
+   "escrutado": 100,
+   "participacion": 82.34,
+   "seats": 3,
+   "parties": {
+    "PP": {
+     "votes": 59291,
+     "pct": 36.07,
+     "seats": 1,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 52797,
+     "pct": 32.11,
+     "seats": 1,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 37405,
+     "pct": 22.75,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 6020,
+     "pct": 3.66,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 3721,
+     "pct": 2.26,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 846,
+     "pct": 0.51,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 596,
+     "pct": 0.36,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 525,
+     "pct": 0.31,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PCTE": {
+     "votes": 288,
+     "pct": 0.17,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "FE de las JONS": {
+     "votes": 259,
+     "pct": 0.15,
+     "seats": 0,
+     "siglas": [
+      "FE de las JONS"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "20": {
+   "escrutado": 100,
+   "participacion": 79.08,
+   "seats": 6,
+   "parties": {
+    "BILDU": {
+     "votes": 170527,
+     "pct": 38.57,
+     "seats": 3,
+     "siglas": [
+      "EH BILDU"
+     ]
+    },
+    "PSOE": {
+     "votes": 111646,
+     "pct": 25.25,
+     "seats": 2,
+     "siglas": [
+      "PSE-EE (PSOE)"
+     ]
+    },
+    "PNV": {
+     "votes": 80427,
+     "pct": 18.19,
+     "seats": 1,
+     "siglas": [
+      "EAJ-PNV"
+     ]
+    },
+    "PP": {
+     "votes": 48664,
+     "pct": 11,
+     "seats": 0,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "VOX": {
+     "votes": 11602,
+     "pct": 2.62,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 9497,
+     "pct": 2.14,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1668,
+     "pct": 0.37,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "ESCAÑOS EN BLANCO": {
+     "votes": 1600,
+     "pct": 0.36,
+     "seats": 0,
+     "siglas": [
+      "ESCAÑOS EN BLANCO"
+     ]
+    },
+    "PACMA": {
+     "votes": 1460,
+     "pct": 0.33,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 1153,
+     "pct": 0.26,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "ELAK/PCTE": {
+     "votes": 362,
+     "pct": 0.08,
+     "seats": 0,
+     "siglas": [
+      "ELAK/PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:19:24.860Z"
+  },
+  "21": {
+   "escrutado": 100,
+   "participacion": 77.15,
+   "seats": 5,
+   "parties": {
+    "PP": {
+     "votes": 103287,
+     "pct": 33.99,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 97525,
+     "pct": 32.09,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 61988,
+     "pct": 20.39,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "AA": {
+     "votes": 21972,
+     "pct": 7.23,
+     "seats": 0,
+     "siglas": [
+      "ADELANTE ANDALUCÍA"
+     ]
+    },
+    "SALF": {
+     "votes": 7620,
+     "pct": 2.5,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "FA": {
+     "votes": 5188,
+     "pct": 1.7,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "PACMA": {
+     "votes": 1102,
+     "pct": 0.36,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 771,
+     "pct": 0.25,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 477,
+     "pct": 0.15,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 234,
+     "pct": 0.07,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "22": {
+   "escrutado": 100,
+   "participacion": 78.67,
+   "seats": 3,
+   "parties": {
+    "PP": {
+     "votes": 49058,
+     "pct": 37.95,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 44357,
+     "pct": 34.31,
+     "seats": 1,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 21930,
+     "pct": 16.96,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 7844,
+     "pct": 6.06,
+     "seats": 0,
+     "siglas": [
+      "CHA-IU-MS-FRENTE AMPLIO"
+     ]
+    },
+    "SALF": {
+     "votes": 1684,
+     "pct": 1.3,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 522,
+     "pct": 0.4,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 509,
+     "pct": 0.39,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PACMA": {
+     "votes": 483,
+     "pct": 0.37,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 228,
+     "pct": 0.17,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "FIA": {
+     "votes": 179,
+     "pct": 0.13,
+     "seats": 0,
+     "siglas": [
+      "FIA"
+     ]
+    },
+    "PCTE": {
+     "votes": 168,
+     "pct": 0.12,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "23": {
+   "escrutado": 100,
+   "participacion": 81.04,
+   "seats": 5,
+   "parties": {
+    "PP": {
+     "votes": 145634,
+     "pct": 36.38,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 136908,
+     "pct": 34.2,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 80313,
+     "pct": 20.06,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "AA": {
+     "votes": 14798,
+     "pct": 3.69,
+     "seats": 0,
+     "siglas": [
+      "ADELANTE ANDALUCÍA"
+     ]
+    },
+    "FA": {
+     "votes": 8009,
+     "pct": 2,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 6429,
+     "pct": 1.6,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PACMA": {
+     "votes": 1329,
+     "pct": 0.33,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1178,
+     "pct": 0.29,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 623,
+     "pct": 0.15,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 462,
+     "pct": 0.11,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 341,
+     "pct": 0.08,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "24": {
+   "escrutado": 100,
+   "participacion": 79.25,
+   "seats": 4,
+   "parties": {
+    "PP": {
+     "votes": 115155,
+     "pct": 39.65,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 106084,
+     "pct": 36.52,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 49233,
+     "pct": 16.95,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 6045,
+     "pct": 2.08,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 3053,
+     "pct": 1.05,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PREPAL": {
+     "votes": 1749,
+     "pct": 0.6,
+     "seats": 0,
+     "siglas": [
+      "PREPAL"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1000,
+     "pct": 0.34,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "PACMA": {
+     "votes": 865,
+     "pct": 0.29,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "ESCAÑOS EN BLANCO": {
+     "votes": 856,
+     "pct": 0.29,
+     "seats": 0,
+     "siglas": [
+      "ESCAÑOS EN BLANCO"
+     ]
+    },
+    "P ALANTRE": {
+     "votes": 728,
+     "pct": 0.25,
+     "seats": 0,
+     "siglas": [
+      "P. ALANTRE"
+     ]
+    },
+    "FO": {
+     "votes": 689,
+     "pct": 0.23,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 442,
+     "pct": 0.15,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:31:24.848Z"
+  },
+  "25": {
+   "escrutado": 99.95,
+   "participacion": 73.19,
+   "seats": 4,
+   "parties": {
+    "PSOE": {
+     "votes": 60244,
+     "pct": 27.38,
+     "seats": 1,
+     "siglas": [
+      "PSC"
+     ]
+    },
+    "ERC": {
+     "votes": 51467,
+     "pct": 23.39,
+     "seats": 1,
+     "siglas": [
+      "ERC"
+     ]
+    },
+    "PP": {
+     "votes": 37510,
+     "pct": 17.05,
+     "seats": 1,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "JUNTS": {
+     "votes": 34823,
+     "pct": 15.83,
+     "seats": 1,
+     "siglas": [
+      "JxCat"
+     ]
+    },
+    "VOX": {
+     "votes": 22493,
+     "pct": 10.22,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "COMUNS-FRONT AMPLI": {
+     "votes": 5517,
+     "pct": 2.5,
+     "seats": 0,
+     "siglas": [
+      "COMUNS-FRONT AMPLI"
+     ]
+    },
+    "ALHORA": {
+     "votes": 2632,
+     "pct": 1.19,
+     "seats": 0,
+     "siglas": [
+      "ALHORA"
+     ]
+    },
+    "PACMA": {
+     "votes": 1343,
+     "pct": 0.61,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 636,
+     "pct": 0.28,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTC": {
+     "votes": 340,
+     "pct": 0.15,
+     "seats": 0,
+     "siglas": [
+      "PCTC"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:19:24.860Z"
+  },
+  "26": {
+   "escrutado": 100,
+   "participacion": 81.99,
+   "seats": 4,
+   "parties": {
+    "PP": {
+     "votes": 75654,
+     "pct": 39.19,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 71070,
+     "pct": 36.82,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 34072,
+     "pct": 17.65,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 4387,
+     "pct": 2.27,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 1901,
+     "pct": 0.98,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "ESCAÑOS EN BLANCO": {
+     "votes": 917,
+     "pct": 0.47,
+     "seats": 0,
+     "siglas": [
+      "ESCAÑOS EN BLANCO"
+     ]
+    },
+    "PACMA": {
+     "votes": 698,
+     "pct": 0.36,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 602,
+     "pct": 0.31,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 473,
+     "pct": 0.24,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 298,
+     "pct": 0.15,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "27": {
+   "escrutado": 100,
+   "participacion": 78.97,
+   "seats": 4,
+   "parties": {
+    "PP": {
+     "votes": 102807,
+     "pct": 49.93,
+     "seats": 3,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 61268,
+     "pct": 29.75,
+     "seats": 1,
+     "siglas": [
+      "PSdeG-PSOE"
+     ]
+    },
+    "BNG": {
+     "votes": 24284,
+     "pct": 11.79,
+     "seats": 0,
+     "siglas": [
+      "BNG"
+     ]
+    },
+    "VOX": {
+     "votes": 11447,
+     "pct": 5.56,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 1550,
+     "pct": 0.75,
+     "seats": 0,
+     "siglas": [
+      "FRENTE AMPLIO-FRONTE AMPLA"
+     ]
+    },
+    "SALF": {
+     "votes": 1311,
+     "pct": 0.63,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "FO": {
+     "votes": 396,
+     "pct": 0.19,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 313,
+     "pct": 0.15,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "28": {
+   "escrutado": 100,
+   "participacion": 83.03,
+   "seats": 38,
+   "parties": {
+    "PP": {
+     "votes": 1660453,
+     "pct": 40.04,
+     "seats": 17,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 1044641,
+     "pct": 25.19,
+     "seats": 10,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 669480,
+     "pct": 16.14,
+     "seats": 6,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 513897,
+     "pct": 12.39,
+     "seats": 5,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 62033,
+     "pct": 1.49,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "D21": {
+     "votes": 41878,
+     "pct": 1.01,
+     "seats": 0,
+     "siglas": [
+      "D21"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 41526,
+     "pct": 1,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "PACMA": {
+     "votes": 18265,
+     "pct": 0.44,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 15559,
+     "pct": 0.37,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "IE": {
+     "votes": 6686,
+     "pct": 0.16,
+     "seats": 0,
+     "siglas": [
+      "IE"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 5254,
+     "pct": 0.12,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "FE de las JONS": {
+     "votes": 4453,
+     "pct": 0.1,
+     "seats": 0,
+     "siglas": [
+      "FE de las JONS"
+     ]
+    },
+    "PCTE": {
+     "votes": 3958,
+     "pct": 0.09,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "PH": {
+     "votes": 2307,
+     "pct": 0.05,
+     "seats": 0,
+     "siglas": [
+      "PH"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "29": {
+   "escrutado": 100,
+   "participacion": 77.45,
+   "seats": 11,
+   "parties": {
+    "29": {
+     "votes": 1501,
+     "pct": 0.16,
+     "seats": 0,
+     "siglas": [
+      "29"
+     ]
+    },
+    "PP": {
+     "votes": 332746,
+     "pct": 35.6,
+     "seats": 4,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 219759,
+     "pct": 23.51,
+     "seats": 3,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 204825,
+     "pct": 21.91,
+     "seats": 3,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "AA": {
+     "votes": 103562,
+     "pct": 11.08,
+     "seats": 1,
+     "siglas": [
+      "ADELANTE ANDALUCÍA"
+     ]
+    },
+    "FA": {
+     "votes": 26617,
+     "pct": 2.84,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 25630,
+     "pct": 2.74,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PACMA": {
+     "votes": 4850,
+     "pct": 0.51,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 2273,
+     "pct": 0.24,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 1568,
+     "pct": 0.16,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 756,
+     "pct": 0.08,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "30": {
+   "escrutado": 100,
+   "participacion": 80.23,
+   "seats": 10,
+   "parties": {
+    "PP": {
+     "votes": 352523,
+     "pct": 40.39,
+     "seats": 4,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 229612,
+     "pct": 26.3,
+     "seats": 3,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 217539,
+     "pct": 24.92,
+     "seats": 3,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 32263,
+     "pct": 3.69,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 18881,
+     "pct": 2.16,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "ESCAÑOS EN BLANCO": {
+     "votes": 3901,
+     "pct": 0.44,
+     "seats": 0,
+     "siglas": [
+      "ESCAÑOS EN BLANCO"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 3228,
+     "pct": 0.36,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 2577,
+     "pct": 0.29,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "3e": {
+     "votes": 1648,
+     "pct": 0.18,
+     "seats": 0,
+     "siglas": [
+      "3e"
+     ]
+    },
+    "PCTE": {
+     "votes": 963,
+     "pct": 0.11,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "31": {
+   "escrutado": 100,
+   "participacion": 79.96,
+   "seats": 5,
+   "parties": {
+    "PSOE": {
+     "votes": 125518,
+     "pct": 31.69,
+     "seats": 2,
+     "siglas": [
+      "PSN-PSOE"
+     ]
+    },
+    "PP": {
+     "votes": 118540,
+     "pct": 29.92,
+     "seats": 2,
+     "siglas": [
+      "UPN-PP"
+     ]
+    },
+    "BILDU": {
+     "votes": 85558,
+     "pct": 21.6,
+     "seats": 1,
+     "siglas": [
+      "EH BILDU"
+     ]
+    },
+    "VOX": {
+     "votes": 32022,
+     "pct": 8.08,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 13789,
+     "pct": 3.48,
+     "seats": 0,
+     "siglas": [
+      "FRENTE AMPLIO-FRONTE ZABALA"
+     ]
+    },
+    "GBAI": {
+     "votes": 6090,
+     "pct": 1.53,
+     "seats": 0,
+     "siglas": [
+      "GBAI"
+     ]
+    },
+    "SALF": {
+     "votes": 3019,
+     "pct": 0.76,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1457,
+     "pct": 0.36,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "PACMA": {
+     "votes": 1275,
+     "pct": 0.32,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 1199,
+     "pct": 0.3,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 962,
+     "pct": 0.24,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "EGUZKILORE": {
+     "votes": 412,
+     "pct": 0.1,
+     "seats": 0,
+     "siglas": [
+      "EGUZKILORE"
+     ]
+    },
+    "PCTE": {
+     "votes": 379,
+     "pct": 0.09,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:37:24.337Z"
+  },
+  "32": {
+   "escrutado": 100,
+   "participacion": 78.05,
+   "seats": 4,
+   "parties": {
+    "PP": {
+     "votes": 96775,
+     "pct": 50.3,
+     "seats": 3,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 56507,
+     "pct": 29.37,
+     "seats": 1,
+     "siglas": [
+      "PSdeG-PSOE"
+     ]
+    },
+    "BNG": {
+     "votes": 22282,
+     "pct": 11.58,
+     "seats": 0,
+     "siglas": [
+      "BNG"
+     ]
+    },
+    "VOX": {
+     "votes": 11065,
+     "pct": 5.75,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 1312,
+     "pct": 0.68,
+     "seats": 0,
+     "siglas": [
+      "FRENTE AMPLIO-FRONTE AMPLA"
+     ]
+    },
+    "SALF": {
+     "votes": 1249,
+     "pct": 0.64,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "FO": {
+     "votes": 313,
+     "pct": 0.16,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 253,
+     "pct": 0.13,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 187,
+     "pct": 0.09,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PCTG": {
+     "votes": 87,
+     "pct": 0.04,
+     "seats": 0,
+     "siglas": [
+      "PCTG"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "33": {
+   "escrutado": 100,
+   "participacion": 78.91,
+   "seats": 7,
+   "parties": {
+    "PP": {
+     "votes": 220870,
+     "pct": 33.86,
+     "seats": 3,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 214851,
+     "pct": 32.94,
+     "seats": 3,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 115804,
+     "pct": 17.75,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 71496,
+     "pct": 10.96,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 6208,
+     "pct": 0.95,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 3931,
+     "pct": 0.6,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 2647,
+     "pct": 0.4,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PACMA": {
+     "votes": 2630,
+     "pct": 0.4,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "PCTE": {
+     "votes": 1417,
+     "pct": 0.21,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 1145,
+     "pct": 0.17,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PUEDE": {
+     "votes": 338,
+     "pct": 0.05,
+     "seats": 0,
+     "siglas": [
+      "PUEDE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "34": {
+   "escrutado": 100,
+   "participacion": 81.1,
+   "seats": 3,
+   "parties": {
+    "PP": {
+     "votes": 43753,
+     "pct": 42.45,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 35412,
+     "pct": 34.35,
+     "seats": 1,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 17426,
+     "pct": 16.9,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 2102,
+     "pct": 2.03,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 1157,
+     "pct": 1.12,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "ESCAÑOS EN BLANCO": {
+     "votes": 373,
+     "pct": 0.36,
+     "seats": 0,
+     "siglas": [
+      "ESCAÑOS EN BLANCO"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 344,
+     "pct": 0.33,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 285,
+     "pct": 0.27,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 227,
+     "pct": 0.22,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PCTE": {
+     "votes": 114,
+     "pct": 0.11,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "FE de las JONS": {
+     "votes": 108,
+     "pct": 0.1,
+     "seats": 0,
+     "siglas": [
+      "FE de las JONS"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "35": {
+   "escrutado": 100,
+   "participacion": 73.38,
+   "seats": 8,
+   "parties": {
+    "PSOE": {
+     "votes": 183235,
+     "pct": 28.88,
+     "seats": 3,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "PP": {
+     "votes": 178195,
+     "pct": 28.09,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "VOX": {
+     "votes": 121091,
+     "pct": 19.09,
+     "seats": 2,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "1ºCAN-CCa": {
+     "votes": 69624,
+     "pct": 10.97,
+     "seats": 1,
+     "siglas": [
+      "1.ºCAN-CCa"
+     ]
+    },
+    "NC-BC, PODEMOS, IU, SUMAR": {
+     "votes": 47309,
+     "pct": 7.45,
+     "seats": 0,
+     "siglas": [
+      "NC-BC, PODEMOS, IU, SUMAR"
+     ]
+    },
+    "SALF": {
+     "votes": 18102,
+     "pct": 2.85,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PACMA": {
+     "votes": 2885,
+     "pct": 0.45,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "DRG": {
+     "votes": 2636,
+     "pct": 0.41,
+     "seats": 0,
+     "siglas": [
+      "D.R.G"
+     ]
+    },
+    "FO": {
+     "votes": 1836,
+     "pct": 0.28,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "ESCAÑOS EN BLANCO": {
+     "votes": 1168,
+     "pct": 0.18,
+     "seats": 0,
+     "siglas": [
+      "ESCAÑOS EN BLANCO"
+     ]
+    },
+    "LIB": {
+     "votes": 1132,
+     "pct": 0.17,
+     "seats": 0,
+     "siglas": [
+      "LIB"
+     ]
+    },
+    "PCPC": {
+     "votes": 963,
+     "pct": 0.15,
+     "seats": 0,
+     "siglas": [
+      "PCPC"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 675,
+     "pct": 0.1,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PCTE": {
+     "votes": 457,
+     "pct": 0.07,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "36": {
+   "escrutado": 100,
+   "participacion": 80.19,
+   "seats": 7,
+   "parties": {
+    "PP": {
+     "votes": 240551,
+     "pct": 39.09,
+     "seats": 3,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 195824,
+     "pct": 31.82,
+     "seats": 3,
+     "siglas": [
+      "PSdeG-PSOE"
+     ]
+    },
+    "BNG": {
+     "votes": 105141,
+     "pct": 17.08,
+     "seats": 1,
+     "siglas": [
+      "BNG"
+     ]
+    },
+    "VOX": {
+     "votes": 42628,
+     "pct": 6.92,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 13161,
+     "pct": 2.13,
+     "seats": 0,
+     "siglas": [
+      "FRENTE AMPLIO - FRONTE AMPLA"
+     ]
+    },
+    "SALF": {
+     "votes": 6114,
+     "pct": 0.99,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1635,
+     "pct": 0.26,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "ESCAÑOS EN BLANCO": {
+     "votes": 1448,
+     "pct": 0.23,
+     "seats": 0,
+     "siglas": [
+      "ESCAÑOS EN BLANCO"
+     ]
+    },
+    "FO": {
+     "votes": 1360,
+     "pct": 0.22,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTG": {
+     "votes": 433,
+     "pct": 0.07,
+     "seats": 0,
+     "siglas": [
+      "PCTG"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:28:24.999Z"
+  },
+  "37": {
+   "escrutado": 100,
+   "participacion": 80.94,
+   "seats": 4,
+   "parties": {
+    "PP": {
+     "votes": 101267,
+     "pct": 47.21,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 64277,
+     "pct": 29.96,
+     "seats": 1,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 37424,
+     "pct": 17.44,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 3843,
+     "pct": 1.79,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 2100,
+     "pct": 0.97,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PREPAL": {
+     "votes": 742,
+     "pct": 0.34,
+     "seats": 0,
+     "siglas": [
+      "PREPAL"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 698,
+     "pct": 0.32,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 455,
+     "pct": 0.21,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 294,
+     "pct": 0.13,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "38": {
+   "escrutado": 99.92,
+   "participacion": 74.03,
+   "seats": 7,
+   "parties": {
+    "PSOE": {
+     "votes": 176573,
+     "pct": 30.04,
+     "seats": 3,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "PP": {
+     "votes": 174889,
+     "pct": 29.75,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "VOX": {
+     "votes": 114570,
+     "pct": 19.49,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "CC": {
+     "votes": 59339,
+     "pct": 10.09,
+     "seats": 1,
+     "siglas": [
+      "CCa-1ºCAN"
+     ]
+    },
+    "NC-BC, PODEMOS, IU, SUMAR": {
+     "votes": 30034,
+     "pct": 5.1,
+     "seats": 0,
+     "siglas": [
+      "NC-BC, PODEMOS, IU, SUMAR"
+     ]
+    },
+    "SALF": {
+     "votes": 16134,
+     "pct": 2.74,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "DRG": {
+     "votes": 4662,
+     "pct": 0.79,
+     "seats": 0,
+     "siglas": [
+      "D.R.G"
+     ]
+    },
+    "PACMA": {
+     "votes": 3256,
+     "pct": 0.55,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 1523,
+     "pct": 0.25,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "LIB": {
+     "votes": 910,
+     "pct": 0.15,
+     "seats": 0,
+     "siglas": [
+      "LIB"
+     ]
+    },
+    "PCTE": {
+     "votes": 505,
+     "pct": 0.08,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "PARTIDO AUTÓNOMOS": {
+     "votes": 483,
+     "pct": 0.08,
+     "seats": 0,
+     "siglas": [
+      "PARTIDO AUTÓNOMOS"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "39": {
+   "escrutado": 100,
+   "participacion": 81.19,
+   "seats": 5,
+   "parties": {
+    "PP": {
+     "votes": 164195,
+     "pct": 43.37,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 131289,
+     "pct": 34.68,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 62788,
+     "pct": 16.58,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 9612,
+     "pct": 2.53,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1754,
+     "pct": 0.46,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 1738,
+     "pct": 0.45,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 883,
+     "pct": 0.23,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "40": {
+   "escrutado": 100,
+   "participacion": 82.55,
+   "seats": 3,
+   "parties": {
+    "PP": {
+     "votes": 41541,
+     "pct": 43.59,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 30262,
+     "pct": 31.75,
+     "seats": 1,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 16867,
+     "pct": 17.7,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 2636,
+     "pct": 2.76,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 1108,
+     "pct": 1.16,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 429,
+     "pct": 0.45,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 293,
+     "pct": 0.3,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PACMA": {
+     "votes": 277,
+     "pct": 0.29,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 230,
+     "pct": 0.24,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PCTE": {
+     "votes": 120,
+     "pct": 0.12,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "41": {
+   "escrutado": 99.93,
+   "participacion": 80.79,
+   "seats": 12,
+   "parties": {
+    "PP": {
+     "votes": 398405,
+     "pct": 31.91,
+     "seats": 4,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 359476,
+     "pct": 28.8,
+     "seats": 4,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 209966,
+     "pct": 16.82,
+     "seats": 2,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "AA": {
+     "votes": 181034,
+     "pct": 14.5,
+     "seats": 2,
+     "siglas": [
+      "ADELANTE ANDALUCÍA"
+     ]
+    },
+    "FA": {
+     "votes": 38043,
+     "pct": 3.04,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 32498,
+     "pct": 2.6,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PACMA": {
+     "votes": 5059,
+     "pct": 0.4,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 4477,
+     "pct": 0.35,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 2318,
+     "pct": 0.18,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 1150,
+     "pct": 0.09,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PCTE": {
+     "votes": 993,
+     "pct": 0.07,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:34:24.588Z"
+  },
+  "42": {
+   "escrutado": 100,
+   "participacion": 79.49,
+   "seats": 2,
+   "parties": {
+    "PP": {
+     "votes": 23794,
+     "pct": 44.41,
+     "seats": 1,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 17191,
+     "pct": 32.09,
+     "seats": 1,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 6107,
+     "pct": 11.4,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "SY": {
+     "votes": 4248,
+     "pct": 7.92,
+     "seats": 0,
+     "siglas": [
+      "SY"
+     ]
+    },
+    "FA": {
+     "votes": 753,
+     "pct": 1.4,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 357,
+     "pct": 0.66,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 175,
+     "pct": 0.32,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "ESCAÑOS EN BLANCO": {
+     "votes": 93,
+     "pct": 0.17,
+     "seats": 0,
+     "siglas": [
+      "ESCAÑOS EN BLANCO"
+     ]
+    },
+    "FO": {
+     "votes": 74,
+     "pct": 0.13,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 65,
+     "pct": 0.12,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 20,
+     "pct": 0.03,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    }
+   },
+   "updated": "2026-11-30T00:52:24.824Z"
+  },
+  "43": {
+   "escrutado": 100,
+   "participacion": 75.31,
+   "seats": 6,
+   "parties": {
+    "PSOE": {
+     "votes": 131612,
+     "pct": 29.47,
+     "seats": 2,
+     "siglas": [
+      "PSC"
+     ]
+    },
+    "ERC": {
+     "votes": 95703,
+     "pct": 21.42,
+     "seats": 2,
+     "siglas": [
+      "ERC"
+     ]
+    },
+    "PP": {
+     "votes": 69946,
+     "pct": 15.66,
+     "seats": 1,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "VOX": {
+     "votes": 65835,
+     "pct": 14.74,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "JUNTS": {
+     "votes": 40859,
+     "pct": 9.14,
+     "seats": 0,
+     "siglas": [
+      "JxCat"
+     ]
+    },
+    "COMUNS-FRONT AMPLI": {
+     "votes": 19167,
+     "pct": 4.29,
+     "seats": 0,
+     "siglas": [
+      "COMUNS-FRONT AMPLI"
+     ]
+    },
+    "SALF": {
+     "votes": 9321,
+     "pct": 2.08,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "ALHORA": {
+     "votes": 3557,
+     "pct": 0.79,
+     "seats": 0,
+     "siglas": [
+      "ALHORA"
+     ]
+    },
+    "PACMA": {
+     "votes": 2994,
+     "pct": 0.67,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 1234,
+     "pct": 0.27,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTC": {
+     "votes": 515,
+     "pct": 0.11,
+     "seats": 0,
+     "siglas": [
+      "PCTC"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 462,
+     "pct": 0.1,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "CNV": {
+     "votes": 256,
+     "pct": 0.05,
+     "seats": 0,
+     "siglas": [
+      "CNV"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "44": {
+   "escrutado": 100,
+   "participacion": 80.88,
+   "seats": 3,
+   "parties": {
+    "PP": {
+     "votes": 28983,
+     "pct": 36.14,
+     "seats": 1,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 26138,
+     "pct": 32.59,
+     "seats": 1,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 15196,
+     "pct": 18.94,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "TERUEL EXISTE": {
+     "votes": 6865,
+     "pct": 8.56,
+     "seats": 0,
+     "siglas": [
+      "TERUEL EXISTE"
+     ]
+    },
+    "SALF": {
+     "votes": 947,
+     "pct": 1.18,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 402,
+     "pct": 0.5,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 270,
+     "pct": 0.33,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PACMA": {
+     "votes": 194,
+     "pct": 0.24,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "PCTE": {
+     "votes": 158,
+     "pct": 0.19,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "FE de las JONS": {
+     "votes": 81,
+     "pct": 0.1,
+     "seats": 0,
+     "siglas": [
+      "FE de las JONS"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "45": {
+   "escrutado": 100,
+   "participacion": 81.21,
+   "seats": 6,
+   "parties": {
+    "PP": {
+     "votes": 166392,
+     "pct": 37.62,
+     "seats": 3,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 140454,
+     "pct": 31.76,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 104622,
+     "pct": 23.65,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 12093,
+     "pct": 2.73,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 8103,
+     "pct": 1.83,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1721,
+     "pct": 0.38,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 1519,
+     "pct": 0.34,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 753,
+     "pct": 0.17,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "FE de las JONS": {
+     "votes": 571,
+     "pct": 0.12,
+     "seats": 0,
+     "siglas": [
+      "FE de las JONS"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "46": {
+   "escrutado": 100,
+   "participacion": 82.05,
+   "seats": 16,
+   "parties": {
+    "PP": {
+     "votes": 531535,
+     "pct": 32.99,
+     "seats": 6,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 425685,
+     "pct": 26.42,
+     "seats": 5,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 317072,
+     "pct": 19.68,
+     "seats": 3,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FV": {
+     "votes": 253854,
+     "pct": 15.75,
+     "seats": 2,
+     "siglas": [
+      "COMPROMIS-EUPV-PODEM-ERPV"
+     ]
+    },
+    "SALF": {
+     "votes": 33280,
+     "pct": 2.06,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PACMA": {
+     "votes": 9567,
+     "pct": 0.59,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 7509,
+     "pct": 0.46,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "VLC": {
+     "votes": 2953,
+     "pct": 0.18,
+     "seats": 0,
+     "siglas": [
+      "VLC"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 2554,
+     "pct": 0.15,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "AGENDA VALENCIANA": {
+     "votes": 2214,
+     "pct": 0.13,
+     "seats": 0,
+     "siglas": [
+      "AGENDA VALENCIANA"
+     ]
+    },
+    "PCTE": {
+     "votes": 1760,
+     "pct": 0.1,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "FE de las JONS": {
+     "votes": 1282,
+     "pct": 0.07,
+     "seats": 0,
+     "siglas": [
+      "FE de las JONS"
+     ]
+    },
+    "RRB": {
+     "votes": 634,
+     "pct": 0.03,
+     "seats": 0,
+     "siglas": [
+      "RRB"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "47": {
+   "escrutado": 100,
+   "participacion": 83.07,
+   "seats": 5,
+   "parties": {
+    "PP": {
+     "votes": 151515,
+     "pct": 43.63,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 114075,
+     "pct": 32.84,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 55915,
+     "pct": 16.1,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 9669,
+     "pct": 2.78,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 3778,
+     "pct": 1.08,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1394,
+     "pct": 0.4,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "PACMA": {
+     "votes": 1282,
+     "pct": 0.36,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "ESCAÑOS EN BLANCO": {
+     "votes": 1201,
+     "pct": 0.34,
+     "seats": 0,
+     "siglas": [
+      "ESCAÑOS EN BLANCO"
+     ]
+    },
+    "FO": {
+     "votes": 965,
+     "pct": 0.27,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 566,
+     "pct": 0.16,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PANCAL-URCI": {
+     "votes": 497,
+     "pct": 0.14,
+     "seats": 0,
+     "siglas": [
+      "PANCAL-URCI"
+     ]
+    },
+    "PCTE": {
+     "votes": 461,
+     "pct": 0.13,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "FE de las JONS": {
+     "votes": 417,
+     "pct": 0.12,
+     "seats": 0,
+     "siglas": [
+      "FE de las JONS"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:31:24.848Z"
+  },
+  "48": {
+   "escrutado": 100,
+   "participacion": 80.04,
+   "seats": 8,
+   "parties": {
+    "PSOE": {
+     "votes": 205995,
+     "pct": 28.49,
+     "seats": 3,
+     "siglas": [
+      "PSE-EE (PSOE)"
+     ]
+    },
+    "BILDU": {
+     "votes": 204017,
+     "pct": 28.22,
+     "seats": 2,
+     "siglas": [
+      "EH Bildu"
+     ]
+    },
+    "PNV": {
+     "votes": 149914,
+     "pct": 20.74,
+     "seats": 2,
+     "siglas": [
+      "EAJ-PNV"
+     ]
+    },
+    "PP": {
+     "votes": 103256,
+     "pct": 14.28,
+     "seats": 1,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "VOX": {
+     "votes": 25208,
+     "pct": 3.48,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 19310,
+     "pct": 2.67,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 2725,
+     "pct": 0.37,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "PACMA": {
+     "votes": 2386,
+     "pct": 0.33,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 1856,
+     "pct": 0.25,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 1137,
+     "pct": 0.15,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PCTE/ELAK": {
+     "votes": 676,
+     "pct": 0.09,
+     "seats": 0,
+     "siglas": [
+      "PCTE/ELAK"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:19:24.860Z"
+  },
+  "49": {
+   "escrutado": 100,
+   "participacion": 78.74,
+   "seats": 3,
+   "parties": {
+    "PP": {
+     "votes": 47724,
+     "pct": 44.47,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 35018,
+     "pct": 32.63,
+     "seats": 1,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 18601,
+     "pct": 17.33,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 1830,
+     "pct": 1.7,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 1166,
+     "pct": 1.08,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PREPAL": {
+     "votes": 611,
+     "pct": 0.56,
+     "seats": 0,
+     "siglas": [
+      "PREPAL"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 334,
+     "pct": 0.31,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 274,
+     "pct": 0.25,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 110,
+     "pct": 0.1,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "50": {
+   "escrutado": 100,
+   "participacion": 80.78,
+   "seats": 7,
+   "parties": {
+    "PP": {
+     "votes": 212539,
+     "pct": 36.38,
+     "seats": 3,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 156554,
+     "pct": 26.8,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 110733,
+     "pct": 18.95,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 77083,
+     "pct": 13.19,
+     "seats": 1,
+     "siglas": [
+      "CHA-IU-MS-FRENTE AMPLIO"
+     ]
+    },
+    "SALF": {
+     "votes": 8584,
+     "pct": 1.46,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "FO": {
+     "votes": 3054,
+     "pct": 0.52,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 2232,
+     "pct": 0.38,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 1201,
+     "pct": 0.2,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "FIA": {
+     "votes": 1020,
+     "pct": 0.17,
+     "seats": 0,
+     "siglas": [
+      "F.I.A."
+     ]
+    },
+    "PCTE": {
+     "votes": 692,
+     "pct": 0.11,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "51": {
+   "escrutado": 100,
+   "participacion": 74.03,
+   "seats": 1,
+   "parties": {
+    "PP": {
+     "votes": 20407,
+     "pct": 44.65,
+     "seats": 1,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 17221,
+     "pct": 37.68,
+     "seats": 0,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 6921,
+     "pct": 15.14,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "SALF": {
+     "votes": 301,
+     "pct": 0.65,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PAZ,CASA Y TRABAJO": {
+     "votes": 220,
+     "pct": 0.48,
+     "seats": 0,
+     "siglas": [
+      "PAZ,CASA Y TRABAJO"
+     ]
+    },
+    "FRENTE OBRERO": {
+     "votes": 164,
+     "pct": 0.35,
+     "seats": 0,
+     "siglas": [
+      "FRENTE OBRERO"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "52": {
+   "escrutado": 100,
+   "participacion": 70.61,
+   "seats": 1,
+   "parties": {
+    "PSOE": {
+     "votes": 19990,
+     "pct": 50.01,
+     "seats": 1,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "PP": {
+     "votes": 15308,
+     "pct": 38.29,
+     "seats": 0,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "VOX": {
+     "votes": 3681,
+     "pct": 9.2,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "SALF": {
+     "votes": 423,
+     "pct": 1.05,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "FO": {
+     "votes": 131,
+     "pct": 0.32,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:40:25.227Z"
+  },
+  "01": {
+   "escrutado": 100,
+   "participacion": 79.98,
+   "seats": 4,
+   "parties": {
+    "PSOE": {
+     "votes": 59970,
+     "pct": 29.41,
+     "seats": 2,
+     "siglas": [
+      "PSE-EE (PSOE)"
+     ]
+    },
+    "BILDU": {
+     "votes": 54179,
+     "pct": 26.57,
+     "seats": 1,
+     "siglas": [
+      "EH BILDU"
+     ]
+    },
+    "PP": {
+     "votes": 40739,
+     "pct": 19.98,
+     "seats": 1,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PNV": {
+     "votes": 26726,
+     "pct": 13.11,
+     "seats": 0,
+     "siglas": [
+      "EAJ-PNV"
+     ]
+    },
+    "VOX": {
+     "votes": 10632,
+     "pct": 5.21,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 5062,
+     "pct": 2.48,
+     "seats": 0,
+     "siglas": [
+      "FRENTE AMPLIO-FRONTE ZABALA"
+     ]
+    },
+    "SALF": {
+     "votes": 1484,
+     "pct": 0.72,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "ESCAÑOS EN BLANCO": {
+     "votes": 810,
+     "pct": 0.39,
+     "seats": 0,
+     "siglas": [
+      "ESCAÑOS EN BLANCO"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 676,
+     "pct": 0.33,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "PACMA": {
+     "votes": 658,
+     "pct": 0.32,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 524,
+     "pct": 0.25,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 309,
+     "pct": 0.15,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PCTE/ELAK": {
+     "votes": 156,
+     "pct": 0.07,
+     "seats": 0,
+     "siglas": [
+      "PCTE/ELAK"
+     ]
+    },
+    "PFAC": {
+     "votes": 150,
+     "pct": 0.07,
+     "seats": 0,
+     "siglas": [
+      "PFAC"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "02": {
+   "escrutado": 100,
+   "participacion": 82.12,
+   "seats": 4,
+   "parties": {
+    "PP": {
+     "votes": 98758,
+     "pct": 40.7,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 77440,
+     "pct": 31.91,
+     "seats": 1,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 50556,
+     "pct": 20.83,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 5808,
+     "pct": 2.39,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 3318,
+     "pct": 1.36,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PACMA": {
+     "votes": 1027,
+     "pct": 0.42,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 705,
+     "pct": 0.29,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 637,
+     "pct": 0.26,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 451,
+     "pct": 0.18,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "03": {
+   "escrutado": 100,
+   "participacion": 79.56,
+   "seats": 12,
+   "parties": {
+    "PP": {
+     "votes": 372744,
+     "pct": 36.33,
+     "seats": 5,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 283722,
+     "pct": 27.65,
+     "seats": 3,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 215610,
+     "pct": 21.01,
+     "seats": 3,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FV": {
+     "votes": 101615,
+     "pct": 9.9,
+     "seats": 1,
+     "siglas": [
+      "COMPROMIS-EUPV-PODEM-ERPV"
+     ]
+    },
+    "SALF": {
+     "votes": 23405,
+     "pct": 2.28,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PACMA": {
+     "votes": 6782,
+     "pct": 0.66,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "FO": {
+     "votes": 6133,
+     "pct": 0.59,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 1726,
+     "pct": 0.16,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    },
+    "PARTIDO AUTÓNOMOS": {
+     "votes": 1536,
+     "pct": 0.14,
+     "seats": 0,
+     "siglas": [
+      "PARTIDO AUTÓNOMOS"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "04": {
+   "escrutado": 100,
+   "participacion": 77.85,
+   "seats": 6,
+   "parties": {
+    "PP": {
+     "votes": 146997,
+     "pct": 38.99,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 103836,
+     "pct": 27.54,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 98326,
+     "pct": 26.08,
+     "seats": 2,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "AA": {
+     "votes": 8007,
+     "pct": 2.12,
+     "seats": 0,
+     "siglas": [
+      "ADELANTE ANDALUCÍA"
+     ]
+    },
+    "SALF": {
+     "votes": 7914,
+     "pct": 2.09,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "FA": {
+     "votes": 5128,
+     "pct": 1.36,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "PACMA": {
+     "votes": 1111,
+     "pct": 0.29,
+     "seats": 0,
+     "siglas": [
+      "PACMA"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 747,
+     "pct": 0.19,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "ESCAÑOS EN BLANCO": {
+     "votes": 744,
+     "pct": 0.19,
+     "seats": 0,
+     "siglas": [
+      "ESCAÑOS EN BLANCO"
+     ]
+    },
+    "FO": {
+     "votes": 529,
+     "pct": 0.14,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 262,
+     "pct": 0.06,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PCTE": {
+     "votes": 233,
+     "pct": 0.06,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "05": {
+   "escrutado": 100,
+   "participacion": 81.76,
+   "seats": 3,
+   "parties": {
+    "PP": {
+     "votes": 46088,
+     "pct": 45.01,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 29989,
+     "pct": 29.28,
+     "seats": 1,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 20561,
+     "pct": 20.08,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 1892,
+     "pct": 1.84,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 1213,
+     "pct": 1.18,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 408,
+     "pct": 0.39,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 264,
+     "pct": 0.25,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 196,
+     "pct": 0.19,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PDSJE": {
+     "votes": 141,
+     "pct": 0.13,
+     "seats": 0,
+     "siglas": [
+      "P.D.S.J.E."
+     ]
+    },
+    "PCTE": {
+     "votes": 105,
+     "pct": 0.1,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "06": {
+   "escrutado": 100,
+   "participacion": 79.79,
+   "seats": 5,
+   "parties": {
+    "PP": {
+     "votes": 164729,
+     "pct": 39.04,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 158903,
+     "pct": 37.65,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 70863,
+     "pct": 16.79,
+     "seats": 1,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 9473,
+     "pct": 2.24,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 6159,
+     "pct": 1.45,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "NEX": {
+     "votes": 2636,
+     "pct": 0.62,
+     "seats": 0,
+     "siglas": [
+      "NEX"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 1671,
+     "pct": 0.39,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "FO": {
+     "votes": 872,
+     "pct": 0.2,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 743,
+     "pct": 0.17,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  },
+  "07": {
+   "escrutado": 100,
+   "participacion": 72.67,
+   "seats": 8,
+   "parties": {
+    "PP": {
+     "votes": 205728,
+     "pct": 34.54,
+     "seats": 3,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 163370,
+     "pct": 27.43,
+     "seats": 2,
+     "siglas": [
+      "PSIB-PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 120627,
+     "pct": 20.25,
+     "seats": 2,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "ARAMÉS-EU-MS": {
+     "votes": 76139,
+     "pct": 12.78,
+     "seats": 1,
+     "siglas": [
+      "ARAMÉS-EU-MS"
+     ]
+    },
+    "SALF": {
+     "votes": 16065,
+     "pct": 2.69,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "FO": {
+     "votes": 3030,
+     "pct": 0.5,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTE": {
+     "votes": 1316,
+     "pct": 0.22,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:19:24.860Z"
+  },
+  "08": {
+   "escrutado": 100,
+   "participacion": 78.25,
+   "seats": 32,
+   "parties": {
+    "PSOE": {
+     "votes": 951757,
+     "pct": 29.67,
+     "seats": 10,
+     "siglas": [
+      "PSC"
+     ]
+    },
+    "ERC": {
+     "votes": 621012,
+     "pct": 19.36,
+     "seats": 7,
+     "siglas": [
+      "ERC"
+     ]
+    },
+    "PP": {
+     "votes": 550894,
+     "pct": 17.17,
+     "seats": 6,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "VOX": {
+     "votes": 328180,
+     "pct": 10.23,
+     "seats": 3,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "COMUNS-FRONT AMPLI": {
+     "votes": 312642,
+     "pct": 9.74,
+     "seats": 3,
+     "siglas": [
+      "COMUNS-FRONT AMPLI"
+     ]
+    },
+    "JUNTS": {
+     "votes": 282308,
+     "pct": 8.8,
+     "seats": 3,
+     "siglas": [
+      "JxCat"
+     ]
+    },
+    "SALF": {
+     "votes": 53423,
+     "pct": 1.66,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "ALHORA": {
+     "votes": 40980,
+     "pct": 1.27,
+     "seats": 0,
+     "siglas": [
+      "ALHORA"
+     ]
+    },
+    "D21": {
+     "votes": 11384,
+     "pct": 0.35,
+     "seats": 0,
+     "siglas": [
+      "D21"
+     ]
+    },
+    "FO": {
+     "votes": 10839,
+     "pct": 0.33,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "PCTC": {
+     "votes": 4643,
+     "pct": 0.14,
+     "seats": 0,
+     "siglas": [
+      "PCTC"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:31:24.848Z"
+  },
+  "09": {
+   "escrutado": 100,
+   "participacion": 80.33,
+   "seats": 4,
+   "parties": {
+    "PP": {
+     "votes": 88831,
+     "pct": 40.2,
+     "seats": 2,
+     "siglas": [
+      "PP"
+     ]
+    },
+    "PSOE": {
+     "votes": 77382,
+     "pct": 35.02,
+     "seats": 2,
+     "siglas": [
+      "PSOE"
+     ]
+    },
+    "VOX": {
+     "votes": 37819,
+     "pct": 17.11,
+     "seats": 0,
+     "siglas": [
+      "VOX"
+     ]
+    },
+    "FA": {
+     "votes": 6593,
+     "pct": 2.98,
+     "seats": 0,
+     "siglas": [
+      "FA"
+     ]
+    },
+    "SALF": {
+     "votes": 2781,
+     "pct": 1.25,
+     "seats": 0,
+     "siglas": [
+      "SALF"
+     ]
+    },
+    "FO": {
+     "votes": 992,
+     "pct": 0.44,
+     "seats": 0,
+     "siglas": [
+      "FO"
+     ]
+    },
+    "MUNDO+JUSTO": {
+     "votes": 965,
+     "pct": 0.43,
+     "seats": 0,
+     "siglas": [
+      "MUNDO+JUSTO"
+     ]
+    },
+    "PODEMOS": {
+     "votes": 945,
+     "pct": 0.42,
+     "seats": 0,
+     "siglas": [
+      "PODEMOS"
+     ]
+    },
+    "PCTE": {
+     "votes": 498,
+     "pct": 0.22,
+     "seats": 0,
+     "siglas": [
+      "PCTE"
+     ]
+    }
+   },
+   "updated": "2026-11-30T01:22:24.580Z"
+  }
+ },
+ "missing": [],
+ "crosscheck": {
+  "source": "Público",
+  "keys": [
+   "PP",
+   "PSOE",
+   "VOX"
+  ],
+  "diffs": {
+   "PP": -15567,
+   "PSOE": -15065,
+   "VOX": -8775
+  },
+  "matches": true
+ }
+}

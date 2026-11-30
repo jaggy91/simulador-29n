@@ -1,0 +1,505 @@
+{
+ "updated": "2026-11-30T01:41:42.023Z",
+ "result": "provisional (99.99 % escrutado)",
+ "resultSource": "Ministerio del Interior, escrutinio provisional, vía RTVE (resultados-elecciones.rtve.es)",
+ "projection": {
+  "commit": "5c9d2a21c86ab33b719cccde85cde45941979794",
+  "updated": "2026-11-12T11:15:49.056Z",
+  "latestPoll": "2026-11-10"
+ },
+ "real": {
+  "seats": {
+   "29": 0,
+   "PP": 134,
+   "PSOE": 116,
+   "VOX": 52,
+   "ERC": 11,
+   "FA": 10,
+   "BILDU": 7,
+   "JUNTS": 5,
+   "AA": 4,
+   "FV": 3,
+   "BNG": 3,
+   "PNV": 3,
+   "CC": 2,
+   "SALF": 0,
+   "PODEMOS": 0,
+   "FO": 0,
+   "PACMA": 0,
+   "NC-BC, PODEMOS, IU, SUMAR": 0,
+   "ALHORA": 0,
+   "D21": 0,
+   "PCTE": 0,
+   "MUNDO+JUSTO": 0,
+   "ESCAÑOS EN BLANCO": 0,
+   "FE de las JONS": 0,
+   "DRG": 0,
+   "TERUEL EXISTE": 0,
+   "IE": 0,
+   "GBAI": 0,
+   "NEX": 0,
+   "SY": 0,
+   "PREPAL": 0,
+   "VLC": 0,
+   "PARTIDO AUTÓNOMOS": 0,
+   "PH": 0,
+   "AGENDA VALENCIANA": 0,
+   "LIB": 0,
+   "3e": 0,
+   "FIA": 0,
+   "PCPC": 0,
+   "P ALANTRE": 0,
+   "RRB": 0,
+   "PANCAL-URCI": 0,
+   "EGUZKILORE": 0,
+   "PUEDE": 0,
+   "CNV": 0,
+   "PFAC": 0,
+   "PDSJE": 0
+  },
+  "blocs": {
+   "derecha": 186,
+   "investidura": 155,
+   "junts": 5
+  },
+  "shares": {
+   "29": 0.01,
+   "PP": 32.94,
+   "PSOE": 28.87,
+   "VOX": 16.1,
+   "ERC": 3,
+   "FA": 5.07,
+   "BILDU": 1.81,
+   "JUNTS": 1.51,
+   "AA": 1.91,
+   "FV": 1.39,
+   "BNG": 1.01,
+   "PNV": 0.9,
+   "CC": 0.45,
+   "SALF": 1.63,
+   "PODEMOS": 0.32,
+   "FO": 0.31,
+   "PACMA": 0.29,
+   "NC-BC, PODEMOS, IU, SUMAR": 0.27,
+   "ALHORA": 0.19,
+   "D21": 0.18,
+   "PCTE": 0.11,
+   "MUNDO+JUSTO": 0.07,
+   "ESCAÑOS EN BLANCO": 0.04,
+   "FE de las JONS": 0.02,
+   "DRG": 0.02,
+   "TERUEL EXISTE": 0.02,
+   "IE": 0.02,
+   "GBAI": 0.02,
+   "NEX": 0.01,
+   "SY": 0.01,
+   "PREPAL": 0.01,
+   "VLC": 0.01,
+   "PARTIDO AUTÓNOMOS": 0.01,
+   "PH": 0.01,
+   "AGENDA VALENCIANA": 0.01,
+   "LIB": 0.01,
+   "3e": 0.01,
+   "FIA": 0.01,
+   "PCPC": 0.01,
+   "P ALANTRE": 0.01,
+   "RRB": 0.01,
+   "PANCAL-URCI": 0.01,
+   "EGUZKILORE": 0.01,
+   "PUEDE": 0.01,
+   "CNV": 0.01,
+   "PFAC": 0.01,
+   "PDSJE": 0.01
+  }
+ },
+ "sources": {
+  "media": {
+   "label": "Media de encuestas",
+   "derecha": {
+    "real": 186,
+    "central": 193,
+    "p05": 177,
+    "p95": 215,
+    "dentro": true,
+    "pMayoria": 0.9604
+   },
+   "investidura": {
+    "real": 155,
+    "central": 149,
+    "p05": 128,
+    "p95": 165,
+    "dentro": true
+   },
+   "partidos": {
+    "PP": {
+     "real": 134,
+     "central": 126,
+     "p05": 112,
+     "p95": 144,
+     "dentro": true
+    },
+    "PSOE": {
+     "real": 116,
+     "central": 115,
+     "p05": 95,
+     "p95": 126,
+     "dentro": true
+    },
+    "VOX": {
+     "real": 52,
+     "central": 66,
+     "p05": 56,
+     "p95": 79,
+     "dentro": false
+    },
+    "AA": {
+     "real": 4,
+     "central": 3,
+     "p05": 0,
+     "p95": 4,
+     "dentro": true
+    },
+    "BNG": {
+     "real": 3,
+     "central": 2,
+     "p05": 0,
+     "p95": 6,
+     "dentro": true
+    },
+    "ERC": {
+     "real": 11,
+     "central": 9,
+     "p05": 6,
+     "p95": 14,
+     "dentro": true
+    },
+    "JUNTS": {
+     "real": 5,
+     "central": 5,
+     "p05": 1,
+     "p95": 8,
+     "dentro": true
+    },
+    "BILDU": {
+     "real": 7,
+     "central": 7,
+     "p05": 3,
+     "p95": 11,
+     "dentro": true
+    },
+    "PNV": {
+     "real": 3,
+     "central": 3,
+     "p05": 1,
+     "p95": 6,
+     "dentro": true
+    },
+    "PODEMOS": {
+     "real": 0,
+     "central": 1,
+     "p05": 0,
+     "p95": 2,
+     "dentro": true
+    },
+    "FA": {
+     "real": 10,
+     "central": 8,
+     "p05": 4,
+     "p95": 13,
+     "dentro": true
+    },
+    "UPN": {
+     "real": 0,
+     "central": 1,
+     "p05": 1,
+     "p95": 1,
+     "dentro": false
+    },
+    "CC": {
+     "real": 2,
+     "central": 1,
+     "p05": 0,
+     "p95": 3,
+     "dentro": true
+    },
+    "FV": {
+     "real": 3,
+     "central": 3,
+     "p05": 1,
+     "p95": 5,
+     "dentro": true
+    }
+   },
+   "errorEncuesta": {
+    "PP": -1.94,
+    "PSOE": -1.49,
+    "VOX": 2.81,
+    "ERC": -0.49,
+    "JUNTS": -0.16,
+    "BILDU": -0.37,
+    "PNV": -0.07,
+    "BNG": -0.04,
+    "CC": -0.02,
+    "AA": -0.41,
+    "PODEMOS": 1.43,
+    "SALF": 0.13,
+    "FA": 0.69,
+    "FV": -0.26
+   }
+  },
+  "cisOficial": {
+   "label": "CIS · estimación oficial",
+   "derecha": {
+    "real": 186,
+    "central": 155,
+    "p05": 131,
+    "p95": 175,
+    "dentro": false,
+    "pMayoria": 0.043
+   },
+   "investidura": {
+    "real": 155,
+    "central": 188,
+    "p05": 168,
+    "p95": 212,
+    "dentro": false
+   },
+   "partidos": {
+    "PP": {
+     "real": 134,
+     "central": 92,
+     "p05": 75,
+     "p95": 105,
+     "dentro": false
+    },
+    "PSOE": {
+     "real": 116,
+     "central": 152,
+     "p05": 133,
+     "p95": 171,
+     "dentro": false
+    },
+    "VOX": {
+     "real": 52,
+     "central": 62,
+     "p05": 50,
+     "p95": 75,
+     "dentro": true
+    },
+    "AA": {
+     "real": 4,
+     "central": 3,
+     "p05": 0,
+     "p95": 5,
+     "dentro": true
+    },
+    "BNG": {
+     "real": 3,
+     "central": 2,
+     "p05": 0,
+     "p95": 6,
+     "dentro": true
+    },
+    "ERC": {
+     "real": 11,
+     "central": 13,
+     "p05": 8,
+     "p95": 17,
+     "dentro": true
+    },
+    "JUNTS": {
+     "real": 5,
+     "central": 4,
+     "p05": 1,
+     "p95": 7,
+     "dentro": true
+    },
+    "BILDU": {
+     "real": 7,
+     "central": 8,
+     "p05": 5,
+     "p95": 13,
+     "dentro": true
+    },
+    "PNV": {
+     "real": 3,
+     "central": 2,
+     "p05": 0,
+     "p95": 5,
+     "dentro": true
+    },
+    "PODEMOS": {
+     "real": 0,
+     "central": 2,
+     "p05": 1,
+     "p95": 4,
+     "dentro": false
+    },
+    "FA": {
+     "real": 10,
+     "central": 7,
+     "p05": 3,
+     "p95": 11,
+     "dentro": true
+    },
+    "FV": {
+     "real": 3,
+     "central": 2,
+     "p05": 0,
+     "p95": 4,
+     "dentro": true
+    }
+   },
+   "errorEncuesta": {
+    "AA": -0.41,
+    "PSOE": 5.13,
+    "PP": -10.64,
+    "VOX": 1,
+    "PODEMOS": 2.78,
+    "ERC": 0,
+    "SALF": 0.17,
+    "BILDU": -0.21,
+    "JUNTS": -0.41,
+    "BNG": -0.11,
+    "PNV": -0.3,
+    "CC": -0.25,
+    "FA": 0.07,
+    "FV": -0.43
+   }
+  },
+  "cis": {
+   "label": "CIS · reestimaciones independientes",
+   "derecha": {
+    "real": 186,
+    "central": 187,
+    "p05": 162,
+    "p95": 201,
+    "dentro": true,
+    "pMayoria": 0.7146
+   },
+   "investidura": {
+    "real": 155,
+    "central": 155,
+    "p05": 141,
+    "p95": 180,
+    "dentro": true
+   },
+   "partidos": {
+    "PP": {
+     "real": 134,
+     "central": 120,
+     "p05": 101,
+     "p95": 133,
+     "dentro": false
+    },
+    "PSOE": {
+     "real": 116,
+     "central": 118,
+     "p05": 103,
+     "p95": 134,
+     "dentro": true
+    },
+    "VOX": {
+     "real": 52,
+     "central": 66,
+     "p05": 52,
+     "p95": 75,
+     "dentro": true
+    },
+    "FA": {
+     "real": 10,
+     "central": 10,
+     "p05": 5,
+     "p95": 16,
+     "dentro": true
+    },
+    "AA": {
+     "real": 4,
+     "central": 3,
+     "p05": 0,
+     "p95": 5,
+     "dentro": true
+    },
+    "BNG": {
+     "real": 3,
+     "central": 2,
+     "p05": 0,
+     "p95": 6,
+     "dentro": true
+    },
+    "ERC": {
+     "real": 11,
+     "central": 9,
+     "p05": 7,
+     "p95": 14,
+     "dentro": true
+    },
+    "JUNTS": {
+     "real": 5,
+     "central": 5,
+     "p05": 2,
+     "p95": 8,
+     "dentro": true
+    },
+    "BILDU": {
+     "real": 7,
+     "central": 7,
+     "p05": 3,
+     "p95": 12,
+     "dentro": true
+    },
+    "PNV": {
+     "real": 3,
+     "central": 3,
+     "p05": 1,
+     "p95": 6,
+     "dentro": true
+    },
+    "PODEMOS": {
+     "real": 0,
+     "central": 2,
+     "p05": 1,
+     "p95": 4,
+     "dentro": false
+    },
+    "UPN": {
+     "real": 0,
+     "central": 1,
+     "p05": 0,
+     "p95": 1,
+     "dentro": true
+    },
+    "FV": {
+     "real": 3,
+     "central": 3,
+     "p05": 1,
+     "p95": 6,
+     "dentro": true
+    },
+    "CC": {
+     "real": 2,
+     "central": 1,
+     "p05": 0,
+     "p95": 3,
+     "dentro": true
+    }
+   },
+   "errorEncuesta": {
+    "ERC": -0.49,
+    "JUNTS": -0.16,
+    "BILDU": -0.37,
+    "PNV": -0.07,
+    "BNG": -0.04,
+    "CC": -0.02,
+    "AA": -0.41,
+    "PP": -4.79,
+    "PSOE": -0.57,
+    "VOX": 1.55,
+    "PODEMOS": 2.93,
+    "SALF": 0.37,
+    "FA": 1.34,
+    "FV": -0.2
+   }
+  }
+ }
+}

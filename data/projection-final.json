@@ -1,0 +1,2174 @@
+{
+ "commit": "5c9d2a21c86ab33b719cccde85cde45941979794",
+ "takenBefore": "2026-11-23T23:00:00Z",
+ "updated": "2026-11-12T11:15:49.056Z",
+ "latestPoll": "2026-11-10",
+ "scenarios": [
+  {
+   "id": "PODEMOS_SEPARADO",
+   "label": "Podemos se presenta por separado",
+   "status": "confirmado",
+   "prob": 1,
+   "appliedBy": null
+  },
+  {
+   "id": "SENADO_PROGRESO",
+   "label": "Senado de Progreso (PSOE + Frente Amplio)",
+   "status": "confirmado",
+   "prob": 1,
+   "appliedBy": "senado-progreso"
+  },
+  {
+   "id": "TERUEL_sin_FA_CHA",
+   "label": "Teruel: FA y CHA no se presentan al Congreso",
+   "status": "confirmado",
+   "prob": 1,
+   "appliedBy": "teruel-cha-fa"
+  },
+  {
+   "id": "FA_retira_pequenas",
+   "label": "El Frente Amplio se retira de provincias pequeñas",
+   "status": "descartado",
+   "prob": 0,
+   "appliedBy": "fa-51-de-52"
+  },
+  {
+   "id": "PACTO_PP_VOX_SENADO",
+   "label": "Pacto PP–Vox para el Senado",
+   "status": "confirmado",
+   "prob": 1,
+   "appliedBy": "pacto-pp-vox-senado"
+  },
+  {
+   "id": "VOTO_EXTERIOR",
+   "label": "Voto de los nacionalizados por la Ley de Nietos",
+   "status": "hipotético",
+   "prob": 0,
+   "appliedBy": null
+  }
+ ],
+ "results": {
+  "media": {
+   "label": "Media de encuestas",
+   "poll": {
+    "PP": 31,
+    "PSOE": 27.38,
+    "VOX": 18.91,
+    "ERC": 2.51,
+    "JUNTS": 1.35,
+    "BILDU": 1.44,
+    "PNV": 0.83,
+    "BNG": 0.97,
+    "CC": 0.43,
+    "AA": 1.5,
+    "PODEMOS": 1.75,
+    "SALF": 1.76,
+    "FA": 5.76,
+    "FV": 1.13
+   },
+   "central": {
+    "congress": {
+     "PP": 126,
+     "PSOE": 115,
+     "VOX": 66,
+     "AA": 3,
+     "BNG": 2,
+     "ERC": 9,
+     "JUNTS": 5,
+     "BILDU": 7,
+     "PNV": 3,
+     "PODEMOS": 1,
+     "FA": 8,
+     "UPN": 1,
+     "CC": 1,
+     "FV": 3
+    },
+    "blocs": {
+     "derecha": 193,
+     "investidura": 149,
+     "junts": 5
+    },
+    "senate": {
+     "elected": {
+      "PSOE": 65,
+      "FA": 3,
+      "PP": 128,
+      "VOX": 5,
+      "ERC": 3,
+      "BILDU": 4,
+      "AHI": 1
+     },
+     "total": {
+      "PSOE": 84,
+      "FA": 4,
+      "PP": 154,
+      "VOX": 7,
+      "ERC": 4,
+      "BILDU": 5,
+      "AHI": 1,
+      "PNV": 1,
+      "CC": 1,
+      "JUNTS": 3,
+      "BNG": 1,
+      "GBAI": 1,
+      "FV": 1
+     },
+     "right": 161,
+     "size": 267,
+     "majority": 134,
+     "threeFifths": 161
+    },
+    "byProvince": {
+     "10": {
+      "PP": 2,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "11": {
+      "PP": 3,
+      "PSOE": 2,
+      "VOX": 2,
+      "AA": 1
+     },
+     "12": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "13": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "14": {
+      "PP": 3,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "15": {
+      "PP": 4,
+      "PSOE": 3,
+      "BNG": 1
+     },
+     "16": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "17": {
+      "PP": 1,
+      "PSOE": 2,
+      "VOX": 1,
+      "ERC": 1,
+      "JUNTS": 1
+     },
+     "18": {
+      "PP": 3,
+      "PSOE": 2,
+      "VOX": 2
+     },
+     "19": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "20": {
+      "PSOE": 2,
+      "BILDU": 3,
+      "PNV": 1
+     },
+     "21": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "22": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "23": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "24": {
+      "PP": 2,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "25": {
+      "PSOE": 2,
+      "ERC": 1,
+      "JUNTS": 1
+     },
+     "26": {
+      "PP": 2,
+      "PSOE": 2
+     },
+     "27": {
+      "PP": 3,
+      "PSOE": 1
+     },
+     "28": {
+      "PP": 15,
+      "PSOE": 10,
+      "VOX": 9,
+      "PODEMOS": 1,
+      "FA": 3
+     },
+     "29": {
+      "PP": 4,
+      "PSOE": 3,
+      "VOX": 3,
+      "AA": 1
+     },
+     "30": {
+      "PP": 4,
+      "PSOE": 2,
+      "VOX": 4
+     },
+     "31": {
+      "PP": 1,
+      "PSOE": 2,
+      "BILDU": 1,
+      "UPN": 1
+     },
+     "32": {
+      "PP": 3,
+      "PSOE": 1
+     },
+     "33": {
+      "PP": 3,
+      "PSOE": 3,
+      "VOX": 1
+     },
+     "34": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "35": {
+      "PP": 2,
+      "PSOE": 3,
+      "VOX": 2,
+      "FA": 1
+     },
+     "36": {
+      "PP": 4,
+      "PSOE": 2,
+      "BNG": 1
+     },
+     "37": {
+      "PP": 2,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "38": {
+      "PP": 3,
+      "PSOE": 2,
+      "FA": 1,
+      "CC": 1
+     },
+     "39": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "40": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "41": {
+      "PP": 4,
+      "PSOE": 4,
+      "VOX": 2,
+      "FA": 1,
+      "AA": 1
+     },
+     "42": {
+      "PP": 1,
+      "PSOE": 1
+     },
+     "43": {
+      "PP": 1,
+      "PSOE": 3,
+      "VOX": 1,
+      "ERC": 1
+     },
+     "44": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "45": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 2
+     },
+     "46": {
+      "PP": 5,
+      "PSOE": 5,
+      "VOX": 4,
+      "FV": 2
+     },
+     "47": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "48": {
+      "PP": 1,
+      "PSOE": 3,
+      "BILDU": 2,
+      "PNV": 2
+     },
+     "49": {
+      "PP": 2,
+      "PSOE": 1
+     },
+     "50": {
+      "PP": 3,
+      "PSOE": 2,
+      "VOX": 2
+     },
+     "51": {
+      "PP": 1
+     },
+     "52": {
+      "PP": 1
+     },
+     "01": {
+      "PP": 1,
+      "PSOE": 2,
+      "BILDU": 1
+     },
+     "02": {
+      "PP": 2,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "03": {
+      "PP": 4,
+      "PSOE": 4,
+      "VOX": 3,
+      "FV": 1
+     },
+     "04": {
+      "PP": 3,
+      "PSOE": 1,
+      "VOX": 2
+     },
+     "05": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "06": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "07": {
+      "PP": 3,
+      "PSOE": 3,
+      "VOX": 2
+     },
+     "08": {
+      "PP": 5,
+      "PSOE": 12,
+      "VOX": 4,
+      "FA": 2,
+      "ERC": 6,
+      "JUNTS": 3
+     },
+     "09": {
+      "PP": 2,
+      "PSOE": 1,
+      "VOX": 1
+     }
+    }
+   },
+   "montecarlo": {
+    "n": 5000,
+    "seats": {
+     "PP": 127.5,
+     "PSOE": 110.5,
+     "VOX": 67.1,
+     "AA": 2.6,
+     "BNG": 3.2,
+     "ERC": 9.8,
+     "JUNTS": 5,
+     "BILDU": 7.3,
+     "PNV": 3.5,
+     "PODEMOS": 0.8,
+     "FA": 7.8,
+     "UPN": 1,
+     "CC": 1.2,
+     "FV": 2.7,
+     "CUP": 0,
+     "NC": 0,
+     "EXISTE": 0,
+     "SALF": 0,
+     "SY": 0
+    },
+    "seatIntervals": {
+     "PP": {
+      "mean": 127.5,
+      "p05": 112,
+      "p50": 127,
+      "p95": 144
+     },
+     "PSOE": {
+      "mean": 110.5,
+      "p05": 95,
+      "p50": 111,
+      "p95": 126
+     },
+     "VOX": {
+      "mean": 67.1,
+      "p05": 56,
+      "p50": 67,
+      "p95": 79
+     },
+     "AA": {
+      "mean": 2.6,
+      "p05": 0,
+      "p50": 3,
+      "p95": 4
+     },
+     "BNG": {
+      "mean": 3.2,
+      "p05": 0,
+      "p50": 2,
+      "p95": 6
+     },
+     "ERC": {
+      "mean": 9.8,
+      "p05": 6,
+      "p50": 9,
+      "p95": 14
+     },
+     "JUNTS": {
+      "mean": 5,
+      "p05": 1,
+      "p50": 5,
+      "p95": 8
+     },
+     "BILDU": {
+      "mean": 7.3,
+      "p05": 3,
+      "p50": 7,
+      "p95": 11
+     },
+     "PNV": {
+      "mean": 3.5,
+      "p05": 1,
+      "p50": 3,
+      "p95": 6
+     },
+     "PODEMOS": {
+      "mean": 0.8,
+      "p05": 0,
+      "p50": 1,
+      "p95": 2
+     },
+     "FA": {
+      "mean": 7.8,
+      "p05": 4,
+      "p50": 8,
+      "p95": 13
+     },
+     "UPN": {
+      "mean": 1,
+      "p05": 1,
+      "p50": 1,
+      "p95": 1
+     },
+     "CC": {
+      "mean": 1.2,
+      "p05": 0,
+      "p50": 1,
+      "p95": 3
+     },
+     "FV": {
+      "mean": 2.7,
+      "p05": 1,
+      "p50": 3,
+      "p95": 5
+     }
+    },
+    "blocs": {
+     "derecha": {
+      "mean": 195.6,
+      "p05": 177,
+      "p50": 195,
+      "p95": 215
+     },
+     "investidura": {
+      "mean": 146.7,
+      "p05": 128,
+      "p50": 147,
+      "p95": 165
+     },
+     "senadoDerecha": {
+      "mean": 154.6,
+      "p05": 130,
+      "p50": 157,
+      "p95": 170
+     }
+    },
+    "prob": {
+     "mayoriaDerecha": 0.9604,
+     "mayoriaDerechaConCC": 0.9696,
+     "juntsDecisivo": 0.012,
+     "investiduraSola": 0.0076,
+     "investiduraConJunts": 0.0196,
+     "senadoMayoriaDerecha": 0.924,
+     "senado35Derecha": 0.393
+    },
+    "scenarioFrequency": {
+     "SENADO_PROGRESO": 1,
+     "TERUEL_sin_FA_CHA": 1,
+     "PACTO_PP_VOX_SENADO": 1
+    }
+   },
+   "seatsInPlay": [
+    {
+     "id": "07",
+     "name": "Baleares",
+     "seats": 8,
+     "gains": "FA",
+     "loses": "PSOE",
+     "need": 182,
+     "pctOfValid": 0.03432628072862246
+    },
+    {
+     "id": "51",
+     "name": "Ceuta",
+     "seats": 1,
+     "gains": "VOX",
+     "loses": "PP",
+     "need": 183,
+     "pctOfValid": 0.5094229323831528
+    },
+    {
+     "id": "15",
+     "name": "A Coruña",
+     "seats": 8,
+     "gains": "PP",
+     "loses": "PSOE",
+     "need": 200,
+     "pctOfValid": 0.0289328410892636
+    },
+    {
+     "id": "34",
+     "name": "Palencia",
+     "seats": 3,
+     "gains": "PP",
+     "loses": "VOX",
+     "need": 333,
+     "pctOfValid": 0.33009516256938937
+    },
+    {
+     "id": "03",
+     "name": "Alicante",
+     "seats": 12,
+     "gains": "PP",
+     "loses": "PSOE",
+     "need": 338,
+     "pctOfValid": 0.03545827725225627
+    },
+    {
+     "id": "26",
+     "name": "La Rioja",
+     "seats": 4,
+     "gains": "VOX",
+     "loses": "PSOE",
+     "need": 652,
+     "pctOfValid": 0.3601115683079727
+    },
+    {
+     "id": "49",
+     "name": "Zamora",
+     "seats": 3,
+     "gains": "VOX",
+     "loses": "PP",
+     "need": 673,
+     "pctOfValid": 0.6302029197216994
+    },
+    {
+     "id": "40",
+     "name": "Segovia",
+     "seats": 3,
+     "gains": "PP",
+     "loses": "VOX",
+     "need": 1145,
+     "pctOfValid": 1.2379181352303934
+    },
+    {
+     "id": "25",
+     "name": "Lleida",
+     "seats": 4,
+     "gains": "PP",
+     "loses": "PSOE",
+     "need": 1372,
+     "pctOfValid": 0.7266795195017055
+    },
+    {
+     "id": "38",
+     "name": "Santa Cruz de Tenerife",
+     "seats": 7,
+     "gains": "PSOE",
+     "loses": "FA",
+     "need": 1692,
+     "pctOfValid": 0.32327462676301216
+    },
+    {
+     "id": "04",
+     "name": "Almería",
+     "seats": 6,
+     "gains": "PSOE",
+     "loses": "PP",
+     "need": 1834,
+     "pctOfValid": 0.5185405092101729
+    },
+    {
+     "id": "43",
+     "name": "Tarragona",
+     "seats": 6,
+     "gains": "JUNTS",
+     "loses": "PSOE",
+     "need": 1901,
+     "pctOfValid": 0.49965305521678793
+    },
+    {
+     "id": "01",
+     "name": "Álava",
+     "seats": 4,
+     "gains": "PNV",
+     "loses": "PSOE",
+     "need": 1923,
+     "pctOfValid": 1.1116956393550663
+    },
+    {
+     "id": "33",
+     "name": "Asturias",
+     "seats": 7,
+     "gains": "VOX",
+     "loses": "PSOE",
+     "need": 3253,
+     "pctOfValid": 0.5275577142949814
+    },
+    {
+     "id": "27",
+     "name": "Lugo",
+     "seats": 4,
+     "gains": "BNG",
+     "loses": "PP",
+     "need": 3636,
+     "pctOfValid": 1.8014090228990993
+    },
+    {
+     "id": "22",
+     "name": "Huesca",
+     "seats": 3,
+     "gains": "PP",
+     "loses": "VOX",
+     "need": 3941,
+     "pctOfValid": 3.140088920051631
+    },
+    {
+     "id": "42",
+     "name": "Soria",
+     "seats": 2,
+     "gains": "SY",
+     "loses": "PSOE",
+     "need": 4061,
+     "pctOfValid": 7.757550287493553
+    },
+    {
+     "id": "32",
+     "name": "Ourense",
+     "seats": 4,
+     "gains": "BNG",
+     "loses": "PP",
+     "need": 4623,
+     "pctOfValid": 2.4377511310785587
+    },
+    {
+     "id": "44",
+     "name": "Teruel",
+     "seats": 3,
+     "gains": "EXISTE",
+     "loses": "VOX",
+     "need": 4907,
+     "pctOfValid": 6.272369362920544
+    },
+    {
+     "id": "17",
+     "name": "Girona",
+     "seats": 6,
+     "gains": "ERC",
+     "loses": "PP",
+     "need": 4966,
+     "pctOfValid": 1.5047208115675033
+    },
+    {
+     "id": "10",
+     "name": "Cáceres",
+     "seats": 4,
+     "gains": "PSOE",
+     "loses": "PP",
+     "need": 5233,
+     "pctOfValid": 2.1497557749267737
+    },
+    {
+     "id": "36",
+     "name": "Pontevedra",
+     "seats": 7,
+     "gains": "PSOE",
+     "loses": "PP",
+     "need": 5357,
+     "pctOfValid": 0.9140421582110231
+    },
+    {
+     "id": "52",
+     "name": "Melilla",
+     "seats": 1,
+     "gains": "VOX",
+     "loses": "PP",
+     "need": 6051,
+     "pctOfValid": 20.900110527770103
+    },
+    {
+     "id": "05",
+     "name": "Ávila",
+     "seats": 3,
+     "gains": "PP",
+     "loses": "PSOE",
+     "need": 6691,
+     "pctOfValid": 6.5560117187117255
+    },
+    {
+     "id": "20",
+     "name": "Gipuzkoa",
+     "seats": 6,
+     "gains": "PP",
+     "loses": "BILDU",
+     "need": 8197,
+     "pctOfValid": 2.1462104213086723
+    }
+   ]
+  },
+  "cisOficial": {
+   "label": "CIS · estimación oficial",
+   "poll": {
+    "AA": 1.5,
+    "PSOE": 34,
+    "PP": 22.3,
+    "VOX": 17.1,
+    "PODEMOS": 3.1,
+    "ERC": 3,
+    "SALF": 1.8,
+    "BILDU": 1.6,
+    "JUNTS": 1.1,
+    "BNG": 0.9,
+    "PNV": 0.6,
+    "CC": 0.2,
+    "FA": 5.14,
+    "FV": 0.96
+   },
+   "central": {
+    "congress": {
+     "PP": 92,
+     "PSOE": 152,
+     "VOX": 62,
+     "AA": 3,
+     "BNG": 2,
+     "ERC": 13,
+     "JUNTS": 4,
+     "BILDU": 8,
+     "PNV": 2,
+     "PODEMOS": 2,
+     "FA": 7,
+     "UPN": 1,
+     "FV": 2
+    },
+    "blocs": {
+     "derecha": 155,
+     "investidura": 188,
+     "junts": 4
+    },
+    "senate": {
+     "elected": {
+      "PSOE": 108,
+      "FA": 31,
+      "BILDU": 6,
+      "PP": 53,
+      "VOX": 3,
+      "ERC": 6,
+      "FV": 2
+     },
+     "total": {
+      "PSOE": 127,
+      "FA": 32,
+      "BILDU": 7,
+      "PP": 79,
+      "VOX": 5,
+      "ERC": 7,
+      "FV": 3,
+      "PNV": 1,
+      "CC": 1,
+      "JUNTS": 3,
+      "BNG": 1,
+      "GBAI": 1
+     },
+     "right": 84,
+     "size": 267,
+     "majority": 134,
+     "threeFifths": 161
+    },
+    "byProvince": {
+     "10": {
+      "PP": 1,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "11": {
+      "PP": 2,
+      "PSOE": 3,
+      "VOX": 2,
+      "AA": 1
+     },
+     "12": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "13": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "14": {
+      "PP": 2,
+      "PSOE": 3,
+      "VOX": 1
+     },
+     "15": {
+      "PP": 3,
+      "PSOE": 4,
+      "BNG": 1
+     },
+     "16": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "17": {
+      "PSOE": 3,
+      "ERC": 2,
+      "JUNTS": 1
+     },
+     "18": {
+      "PP": 2,
+      "PSOE": 3,
+      "VOX": 2
+     },
+     "19": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "20": {
+      "PSOE": 2,
+      "BILDU": 3,
+      "PNV": 1
+     },
+     "21": {
+      "PP": 1,
+      "PSOE": 3,
+      "VOX": 1
+     },
+     "22": {
+      "PP": 1,
+      "PSOE": 2
+     },
+     "23": {
+      "PP": 1,
+      "PSOE": 3,
+      "VOX": 1
+     },
+     "24": {
+      "PP": 1,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "25": {
+      "PSOE": 2,
+      "ERC": 1,
+      "JUNTS": 1
+     },
+     "26": {
+      "PP": 2,
+      "PSOE": 2
+     },
+     "27": {
+      "PP": 2,
+      "PSOE": 2
+     },
+     "28": {
+      "PP": 12,
+      "PSOE": 13,
+      "VOX": 8,
+      "PODEMOS": 2,
+      "FA": 3
+     },
+     "29": {
+      "PP": 3,
+      "PSOE": 4,
+      "VOX": 3,
+      "AA": 1
+     },
+     "30": {
+      "PP": 3,
+      "PSOE": 3,
+      "VOX": 4
+     },
+     "31": {
+      "PP": 1,
+      "PSOE": 2,
+      "BILDU": 1,
+      "UPN": 1
+     },
+     "32": {
+      "PP": 2,
+      "PSOE": 2
+     },
+     "33": {
+      "PP": 2,
+      "PSOE": 4,
+      "VOX": 1
+     },
+     "34": {
+      "PP": 1,
+      "PSOE": 2
+     },
+     "35": {
+      "PP": 2,
+      "PSOE": 4,
+      "VOX": 2
+     },
+     "36": {
+      "PP": 3,
+      "PSOE": 3,
+      "BNG": 1
+     },
+     "37": {
+      "PP": 1,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "38": {
+      "PP": 2,
+      "PSOE": 4,
+      "FA": 1
+     },
+     "39": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "40": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "41": {
+      "PP": 3,
+      "PSOE": 5,
+      "VOX": 2,
+      "FA": 1,
+      "AA": 1
+     },
+     "42": {
+      "PP": 1,
+      "PSOE": 1
+     },
+     "43": {
+      "PSOE": 3,
+      "VOX": 1,
+      "ERC": 2
+     },
+     "44": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "45": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 2
+     },
+     "46": {
+      "PP": 4,
+      "PSOE": 7,
+      "VOX": 4,
+      "FV": 1
+     },
+     "47": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "48": {
+      "PP": 1,
+      "PSOE": 3,
+      "BILDU": 3,
+      "PNV": 1
+     },
+     "49": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "50": {
+      "PP": 2,
+      "PSOE": 3,
+      "VOX": 2
+     },
+     "51": {
+      "PSOE": 1
+     },
+     "52": {
+      "PP": 1
+     },
+     "01": {
+      "PP": 1,
+      "PSOE": 2,
+      "BILDU": 1
+     },
+     "02": {
+      "PP": 1,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "03": {
+      "PP": 3,
+      "PSOE": 5,
+      "VOX": 3,
+      "FV": 1
+     },
+     "04": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 2
+     },
+     "05": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "06": {
+      "PP": 1,
+      "PSOE": 3,
+      "VOX": 1
+     },
+     "07": {
+      "PP": 2,
+      "PSOE": 4,
+      "VOX": 2
+     },
+     "08": {
+      "PP": 3,
+      "PSOE": 14,
+      "VOX": 3,
+      "FA": 2,
+      "ERC": 8,
+      "JUNTS": 2
+     },
+     "09": {
+      "PP": 1,
+      "PSOE": 2,
+      "VOX": 1
+     }
+    }
+   },
+   "montecarlo": {
+    "n": 5000,
+    "seats": {
+     "PP": 90.4,
+     "PSOE": 151.2,
+     "VOX": 62.9,
+     "AA": 2.8,
+     "BNG": 2.9,
+     "ERC": 12.7,
+     "JUNTS": 3.8,
+     "BILDU": 8.7,
+     "PNV": 2.3,
+     "PODEMOS": 2.3,
+     "FA": 6.6,
+     "FV": 2.3,
+     "UPN": 0.4,
+     "NC": 0.1,
+     "CC": 0.3,
+     "SALF": 0,
+     "SY": 0,
+     "EXISTE": 0,
+     "CUP": 0
+    },
+    "seatIntervals": {
+     "PP": {
+      "mean": 90.4,
+      "p05": 75,
+      "p50": 91,
+      "p95": 105
+     },
+     "PSOE": {
+      "mean": 151.2,
+      "p05": 133,
+      "p50": 151,
+      "p95": 171
+     },
+     "VOX": {
+      "mean": 62.9,
+      "p05": 50,
+      "p50": 63,
+      "p95": 75
+     },
+     "AA": {
+      "mean": 2.8,
+      "p05": 0,
+      "p50": 3,
+      "p95": 5
+     },
+     "BNG": {
+      "mean": 2.9,
+      "p05": 0,
+      "p50": 2,
+      "p95": 6
+     },
+     "ERC": {
+      "mean": 12.7,
+      "p05": 8,
+      "p50": 13,
+      "p95": 17
+     },
+     "JUNTS": {
+      "mean": 3.8,
+      "p05": 1,
+      "p50": 4,
+      "p95": 7
+     },
+     "BILDU": {
+      "mean": 8.7,
+      "p05": 5,
+      "p50": 8,
+      "p95": 13
+     },
+     "PNV": {
+      "mean": 2.3,
+      "p05": 0,
+      "p50": 2,
+      "p95": 5
+     },
+     "PODEMOS": {
+      "mean": 2.3,
+      "p05": 1,
+      "p50": 2,
+      "p95": 4
+     },
+     "FA": {
+      "mean": 6.6,
+      "p05": 3,
+      "p50": 7,
+      "p95": 11
+     },
+     "FV": {
+      "mean": 2.3,
+      "p05": 0,
+      "p50": 2,
+      "p95": 4
+     }
+    },
+    "blocs": {
+     "derecha": {
+      "mean": 153.7,
+      "p05": 131,
+      "p50": 154,
+      "p95": 175
+     },
+     "investidura": {
+      "mean": 189.4,
+      "p05": 168,
+      "p50": 189,
+      "p95": 212
+     },
+     "senadoDerecha": {
+      "mean": 90,
+      "p05": 72,
+      "p50": 87,
+      "p95": 117
+     }
+    },
+    "prob": {
+     "mayoriaDerecha": 0.043,
+     "mayoriaDerechaConCC": 0.046,
+     "juntsDecisivo": 0.0612,
+     "investiduraSola": 0.8524,
+     "investiduraConJunts": 0.9136,
+     "senadoMayoriaDerecha": 0.0078,
+     "senado35Derecha": 0
+    },
+    "scenarioFrequency": {
+     "SENADO_PROGRESO": 1,
+     "TERUEL_sin_FA_CHA": 1,
+     "PACTO_PP_VOX_SENADO": 1
+    }
+   },
+   "seatsInPlay": [
+    {
+     "id": "12",
+     "name": "Castellón",
+     "seats": 5,
+     "gains": "PSOE",
+     "loses": "PP",
+     "need": 338,
+     "pctOfValid": 0.10442863939987518
+    },
+    {
+     "id": "22",
+     "name": "Huesca",
+     "seats": 3,
+     "gains": "VOX",
+     "loses": "PSOE",
+     "need": 751,
+     "pctOfValid": 0.598382534560376
+    },
+    {
+     "id": "34",
+     "name": "Palencia",
+     "seats": 3,
+     "gains": "VOX",
+     "loses": "PSOE",
+     "need": 827,
+     "pctOfValid": 0.819777757952439
+    },
+    {
+     "id": "51",
+     "name": "Ceuta",
+     "seats": 1,
+     "gains": "VOX",
+     "loses": "PSOE",
+     "need": 1494,
+     "pctOfValid": 4.158779645919163
+    },
+    {
+     "id": "52",
+     "name": "Melilla",
+     "seats": 1,
+     "gains": "PSOE",
+     "loses": "PP",
+     "need": 1640,
+     "pctOfValid": 5.664548217739707
+    },
+    {
+     "id": "49",
+     "name": "Zamora",
+     "seats": 3,
+     "gains": "PSOE",
+     "loses": "VOX",
+     "need": 1742,
+     "pctOfValid": 1.6311930557246261
+    },
+    {
+     "id": "31",
+     "name": "Navarra",
+     "seats": 5,
+     "gains": "BILDU",
+     "loses": "UPN",
+     "need": 1858,
+     "pctOfValid": 0.5273869368129139
+    },
+    {
+     "id": "07",
+     "name": "Baleares",
+     "seats": 8,
+     "gains": "FA",
+     "loses": "PSOE",
+     "need": 1884,
+     "pctOfValid": 0.3553329171436816
+    },
+    {
+     "id": "35",
+     "name": "Las Palmas",
+     "seats": 8,
+     "gains": "FA",
+     "loses": "PP",
+     "need": 2061,
+     "pctOfValid": 0.36470065702743304
+    },
+    {
+     "id": "17",
+     "name": "Girona",
+     "seats": 6,
+     "gains": "VOX",
+     "loses": "PSOE",
+     "need": 2097,
+     "pctOfValid": 0.6354006326735914
+    },
+    {
+     "id": "01",
+     "name": "Álava",
+     "seats": 4,
+     "gains": "BILDU",
+     "loses": "PP",
+     "need": 2574,
+     "pctOfValid": 1.488016094160086
+    },
+    {
+     "id": "44",
+     "name": "Teruel",
+     "seats": 3,
+     "gains": "PSOE",
+     "loses": "VOX",
+     "need": 2710,
+     "pctOfValid": 3.459677522309175
+    },
+    {
+     "id": "46",
+     "name": "Valencia",
+     "seats": 16,
+     "gains": "FV",
+     "loses": "PSOE",
+     "need": 2752,
+     "pctOfValid": 0.18104238839118314
+    },
+    {
+     "id": "25",
+     "name": "Lleida",
+     "seats": 4,
+     "gains": "ERC",
+     "loses": "JUNTS",
+     "need": 3057,
+     "pctOfValid": 1.619148000826258
+    },
+    {
+     "id": "37",
+     "name": "Salamanca",
+     "seats": 4,
+     "gains": "PP",
+     "loses": "PSOE",
+     "need": 3238,
+     "pctOfValid": 1.5686768467560654
+    },
+    {
+     "id": "26",
+     "name": "La Rioja",
+     "seats": 4,
+     "gains": "VOX",
+     "loses": "PP",
+     "need": 3260,
+     "pctOfValid": 1.8005677864062655
+    },
+    {
+     "id": "16",
+     "name": "Cuenca",
+     "seats": 3,
+     "gains": "PSOE",
+     "loses": "VOX",
+     "need": 3362,
+     "pctOfValid": 2.84346561115058
+    },
+    {
+     "id": "42",
+     "name": "Soria",
+     "seats": 2,
+     "gains": "SY",
+     "loses": "PP",
+     "need": 3632,
+     "pctOfValid": 6.938050392557642
+    },
+    {
+     "id": "21",
+     "name": "Huelva",
+     "seats": 5,
+     "gains": "PP",
+     "loses": "PSOE",
+     "need": 3930,
+     "pctOfValid": 1.3553640342255284
+    },
+    {
+     "id": "15",
+     "name": "A Coruña",
+     "seats": 8,
+     "gains": "VOX",
+     "loses": "PSOE",
+     "need": 3939,
+     "pctOfValid": 0.5698339539445703
+    },
+    {
+     "id": "23",
+     "name": "Jaén",
+     "seats": 5,
+     "gains": "PP",
+     "loses": "PSOE",
+     "need": 4317,
+     "pctOfValid": 1.0758744439321628
+    },
+    {
+     "id": "40",
+     "name": "Segovia",
+     "seats": 3,
+     "gains": "PSOE",
+     "loses": "VOX",
+     "need": 5836,
+     "pctOfValid": 6.30946203079052
+    },
+    {
+     "id": "33",
+     "name": "Asturias",
+     "seats": 7,
+     "gains": "VOX",
+     "loses": "PSOE",
+     "need": 7421,
+     "pctOfValid": 1.2035042879198723
+    },
+    {
+     "id": "13",
+     "name": "Ciudad Real",
+     "seats": 5,
+     "gains": "PSOE",
+     "loses": "PP",
+     "need": 7506,
+     "pctOfValid": 2.547524258499384
+    },
+    {
+     "id": "43",
+     "name": "Tarragona",
+     "seats": 6,
+     "gains": "PP",
+     "loses": "ERC",
+     "need": 7819,
+     "pctOfValid": 2.0551383716070766
+    }
+   ]
+  },
+  "cis": {
+   "label": "CIS · reestimaciones independientes",
+   "poll": {
+    "ERC": 2.51,
+    "JUNTS": 1.35,
+    "BILDU": 1.44,
+    "PNV": 0.83,
+    "BNG": 0.97,
+    "CC": 0.43,
+    "AA": 1.5,
+    "PP": 28.15,
+    "PSOE": 28.3,
+    "VOX": 17.65,
+    "PODEMOS": 3.25,
+    "SALF": 2,
+    "FA": 6.41,
+    "FV": 1.19
+   },
+   "central": {
+    "congress": {
+     "PP": 120,
+     "PSOE": 118,
+     "VOX": 66,
+     "AA": 3,
+     "BNG": 2,
+     "ERC": 9,
+     "JUNTS": 5,
+     "BILDU": 7,
+     "PNV": 3,
+     "PODEMOS": 2,
+     "FA": 10,
+     "UPN": 1,
+     "CC": 1,
+     "FV": 3
+    },
+    "blocs": {
+     "derecha": 187,
+     "investidura": 155,
+     "junts": 5
+    },
+    "senate": {
+     "elected": {
+      "PSOE": 83,
+      "FA": 5,
+      "BILDU": 5,
+      "PP": 108,
+      "ERC": 3,
+      "VOX": 4,
+      "AHI": 1
+     },
+     "total": {
+      "PSOE": 102,
+      "FA": 6,
+      "BILDU": 6,
+      "PP": 134,
+      "ERC": 4,
+      "VOX": 6,
+      "AHI": 1,
+      "PNV": 1,
+      "CC": 1,
+      "JUNTS": 3,
+      "BNG": 1,
+      "GBAI": 1,
+      "FV": 1
+     },
+     "right": 140,
+     "size": 267,
+     "majority": 134,
+     "threeFifths": 161
+    },
+    "byProvince": {
+     "10": {
+      "PP": 1,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "11": {
+      "PP": 3,
+      "PSOE": 2,
+      "VOX": 2,
+      "AA": 1
+     },
+     "12": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "13": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "14": {
+      "PP": 3,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "15": {
+      "PP": 4,
+      "PSOE": 3,
+      "BNG": 1
+     },
+     "16": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "17": {
+      "PSOE": 3,
+      "VOX": 1,
+      "ERC": 1,
+      "JUNTS": 1
+     },
+     "18": {
+      "PP": 3,
+      "PSOE": 2,
+      "VOX": 2
+     },
+     "19": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "20": {
+      "PSOE": 2,
+      "BILDU": 3,
+      "PNV": 1
+     },
+     "21": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "22": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "23": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "24": {
+      "PP": 2,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "25": {
+      "PSOE": 2,
+      "ERC": 1,
+      "JUNTS": 1
+     },
+     "26": {
+      "PP": 2,
+      "PSOE": 2
+     },
+     "27": {
+      "PP": 3,
+      "PSOE": 1
+     },
+     "28": {
+      "PP": 15,
+      "PSOE": 10,
+      "VOX": 8,
+      "PODEMOS": 2,
+      "FA": 3
+     },
+     "29": {
+      "PP": 4,
+      "PSOE": 3,
+      "VOX": 3,
+      "AA": 1
+     },
+     "30": {
+      "PP": 4,
+      "PSOE": 2,
+      "VOX": 4
+     },
+     "31": {
+      "PP": 1,
+      "PSOE": 2,
+      "BILDU": 1,
+      "UPN": 1
+     },
+     "32": {
+      "PP": 3,
+      "PSOE": 1
+     },
+     "33": {
+      "PP": 3,
+      "PSOE": 3,
+      "VOX": 1
+     },
+     "34": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "35": {
+      "PP": 2,
+      "PSOE": 3,
+      "VOX": 2,
+      "FA": 1
+     },
+     "36": {
+      "PP": 3,
+      "PSOE": 3,
+      "BNG": 1
+     },
+     "37": {
+      "PP": 2,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "38": {
+      "PP": 3,
+      "PSOE": 2,
+      "FA": 1,
+      "CC": 1
+     },
+     "39": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "40": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "41": {
+      "PP": 4,
+      "PSOE": 4,
+      "VOX": 2,
+      "FA": 1,
+      "AA": 1
+     },
+     "42": {
+      "PP": 1,
+      "PSOE": 1
+     },
+     "43": {
+      "PP": 1,
+      "PSOE": 3,
+      "VOX": 1,
+      "ERC": 1
+     },
+     "44": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "45": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 2
+     },
+     "46": {
+      "PP": 5,
+      "PSOE": 5,
+      "VOX": 4,
+      "FV": 2
+     },
+     "47": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "48": {
+      "PP": 1,
+      "PSOE": 3,
+      "BILDU": 2,
+      "PNV": 2
+     },
+     "49": {
+      "PP": 2,
+      "PSOE": 1
+     },
+     "50": {
+      "PP": 3,
+      "PSOE": 2,
+      "VOX": 2
+     },
+     "51": {
+      "VOX": 1
+     },
+     "52": {
+      "PP": 1
+     },
+     "01": {
+      "PP": 1,
+      "PSOE": 2,
+      "BILDU": 1
+     },
+     "02": {
+      "PP": 2,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "03": {
+      "PP": 4,
+      "PSOE": 4,
+      "VOX": 3,
+      "FV": 1
+     },
+     "04": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 2
+     },
+     "05": {
+      "PP": 1,
+      "PSOE": 1,
+      "VOX": 1
+     },
+     "06": {
+      "PP": 2,
+      "PSOE": 2,
+      "VOX": 1
+     },
+     "07": {
+      "PP": 3,
+      "PSOE": 2,
+      "VOX": 2,
+      "FA": 1
+     },
+     "08": {
+      "PP": 4,
+      "PSOE": 12,
+      "VOX": 4,
+      "FA": 3,
+      "ERC": 6,
+      "JUNTS": 3
+     },
+     "09": {
+      "PP": 2,
+      "PSOE": 1,
+      "VOX": 1
+     }
+    }
+   },
+   "montecarlo": {
+    "n": 5000,
+    "seats": {
+     "PP": 117.2,
+     "PSOE": 118.3,
+     "VOX": 64,
+     "FA": 10.6,
+     "AA": 2.7,
+     "BNG": 3.4,
+     "ERC": 10,
+     "JUNTS": 5.1,
+     "BILDU": 7.5,
+     "PNV": 3.7,
+     "PODEMOS": 2.4,
+     "UPN": 0.9,
+     "FV": 3,
+     "CC": 1.2,
+     "CUP": 0,
+     "SALF": 0.1,
+     "NC": 0,
+     "EXISTE": 0,
+     "SY": 0
+    },
+    "seatIntervals": {
+     "PP": {
+      "mean": 117.2,
+      "p05": 101,
+      "p50": 117,
+      "p95": 133
+     },
+     "PSOE": {
+      "mean": 118.3,
+      "p05": 103,
+      "p50": 118,
+      "p95": 134
+     },
+     "VOX": {
+      "mean": 64,
+      "p05": 52,
+      "p50": 64,
+      "p95": 75
+     },
+     "FA": {
+      "mean": 10.6,
+      "p05": 5,
+      "p50": 10,
+      "p95": 16
+     },
+     "AA": {
+      "mean": 2.7,
+      "p05": 0,
+      "p50": 3,
+      "p95": 5
+     },
+     "BNG": {
+      "mean": 3.4,
+      "p05": 0,
+      "p50": 3,
+      "p95": 6
+     },
+     "ERC": {
+      "mean": 10,
+      "p05": 7,
+      "p50": 10,
+      "p95": 14
+     },
+     "JUNTS": {
+      "mean": 5.1,
+      "p05": 2,
+      "p50": 5,
+      "p95": 8
+     },
+     "BILDU": {
+      "mean": 7.5,
+      "p05": 3,
+      "p50": 7,
+      "p95": 12
+     },
+     "PNV": {
+      "mean": 3.7,
+      "p05": 1,
+      "p50": 3,
+      "p95": 6
+     },
+     "PODEMOS": {
+      "mean": 2.4,
+      "p05": 1,
+      "p50": 2,
+      "p95": 4
+     },
+     "UPN": {
+      "mean": 0.9,
+      "p05": 0,
+      "p50": 1,
+      "p95": 1
+     },
+     "FV": {
+      "mean": 3,
+      "p05": 1,
+      "p50": 3,
+      "p95": 6
+     },
+     "CC": {
+      "mean": 1.2,
+      "p05": 0,
+      "p50": 1,
+      "p95": 3
+     }
+    },
+    "blocs": {
+     "derecha": {
+      "mean": 182.1,
+      "p05": 162,
+      "p50": 182,
+      "p95": 201
+     },
+     "investidura": {
+      "mean": 160,
+      "p05": 141,
+      "p50": 160,
+      "p95": 180
+     },
+     "senadoDerecha": {
+      "mean": 137.9,
+      "p05": 106,
+      "p50": 140,
+      "p95": 163
+     }
+    },
+    "prob": {
+     "mayoriaDerecha": 0.7146,
+     "mayoriaDerechaConCC": 0.7468,
+     "juntsDecisivo": 0.0972,
+     "investiduraSola": 0.093,
+     "investiduraConJunts": 0.1902,
+     "senadoMayoriaDerecha": 0.622,
+     "senado35Derecha": 0.0836
+    },
+    "scenarioFrequency": {
+     "SENADO_PROGRESO": 1,
+     "TERUEL_sin_FA_CHA": 1,
+     "PACTO_PP_VOX_SENADO": 1
+    }
+   },
+   "seatsInPlay": [
+    {
+     "id": "11",
+     "name": "Cádiz",
+     "seats": 8,
+     "gains": "PSOE",
+     "loses": "PP",
+     "need": 81,
+     "pctOfValid": 0.01064929123050588
+    },
+    {
+     "id": "49",
+     "name": "Zamora",
+     "seats": 3,
+     "gains": "VOX",
+     "loses": "PP",
+     "need": 90,
+     "pctOfValid": 0.08427518657589916
+    },
+    {
+     "id": "51",
+     "name": "Ceuta",
+     "seats": 1,
+     "gains": "PP",
+     "loses": "VOX",
+     "need": 124,
+     "pctOfValid": 0.3451635351426583
+    },
+    {
+     "id": "29",
+     "name": "Málaga",
+     "seats": 11,
+     "gains": "FA",
+     "loses": "VOX",
+     "need": 240,
+     "pctOfValid": 0.02607828265815935
+    },
+    {
+     "id": "27",
+     "name": "Lugo",
+     "seats": 4,
+     "gains": "BNG",
+     "loses": "PP",
+     "need": 571,
+     "pctOfValid": 0.2828945412748586
+    },
+    {
+     "id": "17",
+     "name": "Girona",
+     "seats": 6,
+     "gains": "ERC",
+     "loses": "PSOE",
+     "need": 794,
+     "pctOfValid": 0.24058491829505893
+    },
+    {
+     "id": "38",
+     "name": "Santa Cruz de Tenerife",
+     "seats": 7,
+     "gains": "PSOE",
+     "loses": "PP",
+     "need": 989,
+     "pctOfValid": 0.1889589869199876
+    },
+    {
+     "id": "34",
+     "name": "Palencia",
+     "seats": 3,
+     "gains": "PP",
+     "loses": "VOX",
+     "need": 1284,
+     "pctOfValid": 1.2728372176016336
+    },
+    {
+     "id": "01",
+     "name": "Álava",
+     "seats": 4,
+     "gains": "PNV",
+     "loses": "PSOE",
+     "need": 1307,
+     "pctOfValid": 0.7555830476531833
+    },
+    {
+     "id": "08",
+     "name": "Barcelona",
+     "seats": 32,
+     "gains": "PSOE",
+     "loses": "FA",
+     "need": 1723,
+     "pctOfValid": 0.0628090786276344
+    },
+    {
+     "id": "32",
+     "name": "Ourense",
+     "seats": 4,
+     "gains": "BNG",
+     "loses": "PP",
+     "need": 1785,
+     "pctOfValid": 0.9412521553883391
+    },
+    {
+     "id": "40",
+     "name": "Segovia",
+     "seats": 3,
+     "gains": "PP",
+     "loses": "VOX",
+     "need": 2025,
+     "pctOfValid": 2.189307530136764
+    },
+    {
+     "id": "43",
+     "name": "Tarragona",
+     "seats": 6,
+     "gains": "JUNTS",
+     "loses": "PSOE",
+     "need": 2845,
+     "pctOfValid": 0.7477750734633156
+    },
+    {
+     "id": "26",
+     "name": "La Rioja",
+     "seats": 4,
+     "gains": "VOX",
+     "loses": "PSOE",
+     "need": 3642,
+     "pctOfValid": 2.0115212336446535
+    },
+    {
+     "id": "44",
+     "name": "Teruel",
+     "seats": 3,
+     "gains": "EXISTE",
+     "loses": "VOX",
+     "need": 3842,
+     "pctOfValid": 4.921350617410463
+    },
+    {
+     "id": "24",
+     "name": "León",
+     "seats": 4,
+     "gains": "PSOE",
+     "loses": "PP",
+     "need": 4025,
+     "pctOfValid": 1.4059809205769238
+    },
+    {
+     "id": "14",
+     "name": "Córdoba",
+     "seats": 6,
+     "gains": "FA",
+     "loses": "PP",
+     "need": 4043,
+     "pctOfValid": 0.7928632502098352
+    },
+    {
+     "id": "15",
+     "name": "A Coruña",
+     "seats": 8,
+     "gains": "BNG",
+     "loses": "PSOE",
+     "need": 4538,
+     "pctOfValid": 0.6564861643153911
+    },
+    {
+     "id": "25",
+     "name": "Lleida",
+     "seats": 4,
+     "gains": "PP",
+     "loses": "PSOE",
+     "need": 4550,
+     "pctOfValid": 2.4099193339088893
+    },
+    {
+     "id": "42",
+     "name": "Soria",
+     "seats": 2,
+     "gains": "SY",
+     "loses": "PSOE",
+     "need": 4605,
+     "pctOfValid": 8.7968976847253
+    },
+    {
+     "id": "22",
+     "name": "Huesca",
+     "seats": 3,
+     "gains": "PP",
+     "loses": "VOX",
+     "need": 4750,
+     "pctOfValid": 3.7847399286078534
+    },
+    {
+     "id": "52",
+     "name": "Melilla",
+     "seats": 1,
+     "gains": "VOX",
+     "loses": "PP",
+     "need": 5495,
+     "pctOfValid": 18.979690522243715
+    },
+    {
+     "id": "10",
+     "name": "Cáceres",
+     "seats": 4,
+     "gains": "PP",
+     "loses": "PSOE",
+     "need": 5897,
+     "pctOfValid": 2.4225518751463513
+    },
+    {
+     "id": "33",
+     "name": "Asturias",
+     "seats": 7,
+     "gains": "FA",
+     "loses": "PP",
+     "need": 6391,
+     "pctOfValid": 1.036466898254013
+    },
+    {
+     "id": "30",
+     "name": "Murcia",
+     "seats": 10,
+     "gains": "PSOE",
+     "loses": "VOX",
+     "need": 6599,
+     "pctOfValid": 0.8280568082858384
+    }
+   ]
+  }
+ }
+}
